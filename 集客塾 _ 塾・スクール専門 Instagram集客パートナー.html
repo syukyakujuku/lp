@@ -1,0 +1,2123 @@
+<!DOCTYPE html>
+<!-- saved from url=(0047)https://kousuke-91.github.io/shukyakujuku/#hero -->
+<html lang="ja"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=5.0">
+  <meta name="format-detection" content="telephone=no">
+  <title>集客塾 | 塾・スクール専門 Instagram集客パートナー</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link href="./集客塾 _ 塾・スクール専門 Instagram集客パートナー_files/css2" rel="stylesheet">
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+    body{touch-action:pan-y}
+    :root{
+      --ink:#1a1a2e;
+      --ivory:#f9f8f5;
+      --cream:#f2efe8;
+      --deep:#0f1729;
+      --grad-1:#e85d8a;
+      --grad-2:#f4a044;
+      --gold-light:#e8d5a3;
+      --border:rgba(26,26,46,0.1);
+      --nav-h:68px;
+      --col:700px;
+      --wide:1060px;
+    }
+    html{scroll-behavior:smooth;scroll-padding-top:var(--nav-h);overflow-x:hidden;overflow-y:auto;max-width:100vw;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+    body{
+      font-family:'Noto Serif JP',serif;
+      background:var(--ivory);color:var(--ink);
+      overflow-x:hidden;word-break:keep-all;overflow-wrap:break-word;
+      line-height:1.9;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+    img,video,iframe,embed,object{max-width:100%;height:auto;display:block;-webkit-user-select:none;user-select:none}
+
+    /* ════════════════════════
+       NAV
+    ════════════════════════ */
+    nav{
+      position:fixed;top:0;left:0;right:0;z-index:200;
+      height:var(--nav-h);
+      padding:0 clamp(1.4rem,4vw,3.5rem);
+      display:flex;align-items:center;justify-content:space-between;gap:1rem;
+      background:rgba(249,248,245,0.97);
+      -webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);
+      border-bottom:1px solid var(--border);
+      transition:box-shadow .3s;
+      overflow:hidden;
+    }
+    nav.scrolled{box-shadow:0 2px 24px rgba(0,0,0,0.07)}
+
+    .nav-brand{text-decoration:none;display:flex;flex-direction:column;gap:1px}
+    .nav-brand-ja{
+      font-family:'Shippori Mincho',serif;font-size:1.25rem;font-weight:800;
+      background:linear-gradient(135deg,var(--grad-1),var(--grad-2));
+      background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;
+      letter-spacing:.1em;line-height:1;
+    }
+    .nav-brand-en{font-size:.55rem;letter-spacing:.22em;color:rgba(26,26,46,.35);text-transform:uppercase;line-height:1}
+
+    .nav-links{display:flex;list-style:none;gap:0}
+    .nav-links li{display:flex;flex-direction:column;align-items:center}
+    .nav-links a{
+      display:flex;flex-direction:column;align-items:center;gap:1px;
+      text-decoration:none;padding:.35rem .8rem;position:relative;
+    }
+    .nav-links a .en{font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;color:var(--grad-1);line-height:1}
+    .nav-links a .ja{font-size:.68rem;letter-spacing:.08em;color:rgba(26,26,46,.55);line-height:1;transition:color .2s}
+    .nav-links a::after{
+      content:'';position:absolute;bottom:0;left:.8rem;right:.8rem;
+      height:2px;background:linear-gradient(135deg,var(--grad-1),var(--grad-2));
+      transform:scaleX(0);transition:transform .25s;border-radius:2px;
+    }
+    .nav-links a:hover .ja,.nav-links a.active .ja{color:var(--ink)}
+    .nav-links a.active::after{transform:scaleX(1)}
+
+    .nav-cta{
+      display:flex;flex-direction:column;align-items:center;gap:1px;
+      padding:.5rem 1.2rem;
+      background:linear-gradient(135deg,var(--grad-1),var(--grad-2));
+      border:none;border-radius:2rem;cursor:pointer;
+      text-decoration:none;flex-shrink:0;
+      transition:transform .2s,box-shadow .2s;
+    }
+    .nav-cta .en{font-size:.55rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.7);line-height:1}
+    .nav-cta .ja{font-size:.7rem;letter-spacing:.06em;color:#fff;font-family:'Noto Serif JP',serif;line-height:1}
+    .nav-cta:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(232,93,138,.38)}
+
+    .hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;flex-shrink:0;padding:4px}
+    .hamburger span{width:22px;height:2px;background:var(--ink);display:block;transition:all .3s;border-radius:2px}
+    .hamburger.open span:nth-child(1){transform:rotate(45deg) translate(5px,5px)}
+    .hamburger.open span:nth-child(2){opacity:0}
+    .hamburger.open span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px)}
+
+    .mobile-drawer{
+      display:none;position:fixed;inset:0;
+      background:rgba(10,16,30,.97);z-index:190;
+      flex-direction:column;align-items:center;justify-content:center;gap:2.2rem;
+      overflow:hidden;overscroll-behavior:contain;
+      touch-action:none;
+    }
+    .mobile-drawer.open{display:flex}
+    .mobile-drawer .close-btn{position:absolute;top:1.2rem;right:1.5rem;font-size:2rem;cursor:pointer;color:rgba(255,255,255,.4);line-height:1;transition:color .2s;background:none;border:none}
+    .mobile-drawer .close-btn:hover{color:#fff}
+    .mobile-drawer a{
+      display:flex;flex-direction:column;align-items:center;gap:2px;
+      text-decoration:none;transition:opacity .2s;
+    }
+    .mobile-drawer a:hover{opacity:.75}
+    .mobile-drawer a .en{font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:var(--grad-1)}
+    .mobile-drawer a .ja{font-size:1.15rem;font-family:'Shippori Mincho',serif;font-weight:700;color:#fff;letter-spacing:.1em}
+    .mobile-drawer .drawer-cta{
+      margin-top:.5rem;padding:.85rem 2.5rem;
+      background:linear-gradient(135deg,var(--grad-1),var(--grad-2));
+      border-radius:3rem;
+    }
+    .mobile-drawer .drawer-cta .ja{font-size:.9rem}
+
+    /* ════════════════════════
+       FAB
+    ════════════════════════ */
+    #scrollTop{
+      position:fixed;bottom:2rem;right:2rem;z-index:150;
+      width:44px;height:44px;border-radius:50%;
+      background:linear-gradient(135deg,var(--grad-1),var(--grad-2));
+      color:#fff;font-size:1.1rem;border:none;cursor:pointer;
+      display:flex;align-items:center;justify-content:center;
+      box-shadow:0 4px 16px rgba(232,93,138,.4);
+      opacity:0;pointer-events:none;transition:opacity .3s,transform .2s;
+    }
+    #scrollTop.show{opacity:1;pointer-events:auto}
+    #scrollTop:hover{transform:translateY(-2px)}
+
+    /* ════════════════════════
+       共通レイアウト
+    ════════════════════════ */
+    .sec{padding:clamp(5rem,9vw,8rem) clamp(1.4rem,5vw,3.5rem);box-sizing:border-box;width:100%;overflow:clip;max-width:100%}
+    .sec-dark{background:var(--deep)}
+    .sec-cream{background:var(--cream)}
+    .sec-ivory{background:var(--ivory)}
+    .sec-white{background:#fff}
+
+    .inner{max-width:var(--col);margin:0 auto;width:100%;box-sizing:border-box;overflow:clip}
+    .inner-wide{max-width:var(--wide);margin:0 auto;width:100%;box-sizing:border-box;overflow:clip}
+
+    /* セクション大ラベル（hidariude風・英語+日本語2段） */
+    .sec-label{
+      display:flex;flex-direction:column;gap:.3rem;
+      margin-bottom:clamp(2rem,4vw,3rem);
+    }
+    .sec-label .en{
+      font-family:'DM Serif Display',serif;font-style:italic;
+      font-size:clamp(3.5rem,8vw,6.5rem);line-height:.9;
+      background:linear-gradient(135deg,rgba(232,93,138,.18),rgba(244,160,68,.12));
+      -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+      letter-spacing:-.02em;
+      max-width:100%;overflow:hidden;
+    }
+    .sec-label-dark .en{
+      background:linear-gradient(135deg,rgba(232,93,138,.35),rgba(244,160,68,.25));
+      -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+    }
+    .sec-label .ja{
+      font-size:.65rem;letter-spacing:.24em;text-transform:uppercase;
+      color:var(--grad-1);
+    }
+
+    /* 本文見出し */
+    .h2{
+      font-family:'Shippori Mincho',serif;
+      font-size:clamp(1.6rem,3.5vw,2.4rem);font-weight:800;line-height:1.3;
+      margin-bottom:1rem;
+    }
+    .h2-white{color:#fff}
+    .h3{
+      font-family:'Shippori Mincho',serif;
+      font-size:clamp(1rem,2vw,1.3rem);font-weight:700;line-height:1.4;
+      margin-bottom:.6rem;
+    }
+    .h3-white{color:#fff}
+
+    .lead{font-size:clamp(.85rem,1.6vw,.96rem);line-height:2.05;color:rgba(26,26,46,.62)}
+    .lead-white{color:rgba(255,255,255,.52)}
+    .lead p+p{margin-top:1.2em}
+
+    .grad-text{
+      background:linear-gradient(135deg,var(--grad-1),var(--grad-2));
+      background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;
+    }
+
+    .divider{width:36px;height:3px;background:linear-gradient(135deg,var(--grad-1),var(--grad-2));border-radius:2px;margin:1.4rem 0}
+    .divider-center{margin:1.4rem auto}
+
+    /* ボタン */
+    .btn{
+      display:inline-flex;align-items:center;gap:.5rem;
+      font-family:'Noto Serif JP',serif;border-radius:3rem;
+      text-decoration:none;cursor:pointer;border:none;
+      transition:transform .2s,box-shadow .2s;white-space:nowrap;
+    }
+    .btn:hover{transform:translateY(-2px)}
+    .btn-primary{
+      padding:.88rem 2.2rem;font-size:clamp(.8rem,1.4vw,.9rem);letter-spacing:.06em;
+      background:linear-gradient(135deg,var(--grad-1),var(--grad-2));color:#fff;
+    }
+    .btn-primary:hover{box-shadow:0 10px 28px rgba(232,93,138,.4)}
+    .btn-outline{
+      padding:.85rem 2rem;font-size:clamp(.8rem,1.4vw,.9rem);letter-spacing:.06em;
+      border:1px solid rgba(26,26,46,.2);color:rgba(26,26,46,.72);background:transparent;
+    }
+    .btn-outline:hover{border-color:var(--grad-1);color:var(--grad-1)}
+    .btn-outline-white{
+      padding:.85rem 2rem;font-size:clamp(.8rem,1.4vw,.9rem);letter-spacing:.06em;
+      border:1px solid rgba(255,255,255,.3);color:rgba(255,255,255,.8);background:transparent;
+    }
+    .btn-outline-white:hover{border-color:#fff;color:#fff}
+    .btn-group{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center}
+
+    /* ════════════════════════
+       HERO
+    ════════════════════════ */
+    #hero{
+      min-height:100vh;min-height:100dvh;background:var(--deep);
+      display:flex;flex-direction:column;align-items:center;justify-content:center;
+      padding:var(--nav-h) clamp(1.4rem,5vw,3.5rem) 0;
+      position:relative;overflow:hidden;max-width:100%;box-sizing:border-box;
+    }
+    .hero-bg{
+      position:absolute;inset:0;
+      background:
+        radial-gradient(ellipse 70% 60% at 80% 30%,rgba(232,93,138,.18) 0%,transparent 55%),
+        radial-gradient(ellipse 55% 50% at 5% 80%,rgba(244,160,68,.12) 0%,transparent 55%),
+        var(--deep);
+    }
+    /* 流れる波線装飾（hidariude風） */
+    .hero-waves{
+      position:absolute;inset:0;z-index:1;pointer-events:none;
+      overflow:hidden;
+    }
+    .hero-waves svg{position:absolute;bottom:0;left:0;width:100%;opacity:.18;-webkit-transform:translateZ(0);transform:translateZ(0);pointer-events:none}
+
+    /* グリッド装飾 */
+    .hero-grid{
+      position:absolute;inset:0;opacity:.02;
+      background-image:linear-gradient(rgba(255,255,255,1) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,1) 1px,transparent 1px);
+      background-size:64px 64px;
+    }
+
+    .hero-inner{
+      position:relative;z-index:2;
+      width:100%;max-width:min(var(--wide),100%);box-sizing:border-box;
+      /* デスクトップ：左テキスト / 右ロゴの2列、全体を中央揃え */
+      display:grid;grid-template-columns:1fr 1fr;align-items:center;
+      gap:clamp(2rem,4vw,5rem);
+      min-width:0;overflow:clip;
+      padding:clamp(2rem,5vw,4rem) 0 clamp(3rem,6vw,5rem);
+    }
+
+    .hero-text{min-width:0;overflow:hidden;width:100%;text-align:left}
+    /* 左：テキスト */
+    .hero-text .eyebrow{
+      display:inline-block;padding:.28rem .95rem;
+      border:1px solid rgba(232,93,138,.5);border-radius:2rem;
+      font-size:.62rem;letter-spacing:.18em;color:var(--grad-1);
+      margin-bottom:1.2rem;
+      animation:fadeUp .7s .05s both;
+    }
+    .hero-title{
+      font-family:'Shippori Mincho',serif;
+      /* 組織の左腕級の大きさ */
+      font-size:clamp(2.8rem,7vw,6rem);font-weight:800;
+      line-height:1.08;color:#fff;
+      margin-bottom:1.4rem;letter-spacing:-.02em;
+      animation:fadeUp .7s .2s both;
+    }
+    .hero-title .eyebrow-line{
+      display:block;font-size:clamp(.85rem,1.8vw,1.1rem);font-weight:400;
+      color:rgba(255,255,255,.55);letter-spacing:.06em;
+      margin-bottom:.5rem;font-family:'Noto Serif JP',serif;
+    }
+    .hero-title .accent{
+      background:linear-gradient(135deg,var(--grad-1),var(--grad-2));
+      background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;
+    }
+    .hero-body{
+      font-size:clamp(.83rem,1.5vw,.93rem);line-height:2.05;
+      color:rgba(255,255,255,.48);max-width:520px;
+      margin:0 0 2rem;
+      animation:fadeUp .7s .4s both;
+    }
+    .hero-btns{animation:fadeUp .7s .6s both;display:flex;justify-content:flex-start}
+
+    /* ══ ヒーロービジュアル ══ */
+    .hero-visual{
+      display:flex;align-items:center;justify-content:center;width:100%;
+      animation:fadeUp .7s .3s both;
+    }
+    .hero-logo-card{
+      position:relative;
+      width:clamp(220px,28vw,360px);
+      aspect-ratio:1/1;
+      flex-shrink:0;
+    }
+    /* 背景グロー */
+    .hero-logo-card::before{
+      content:'';position:absolute;inset:-20%;border-radius:50%;
+      background:radial-gradient(circle,rgba(232,93,138,.22) 0%,rgba(244,160,68,.1) 45%,transparent 70%);
+      animation:ringPulse 4s ease-in-out infinite;
+      pointer-events:none;
+    }
+    /* 波紋1 */
+    .hero-logo-card::after{
+      content:'';position:absolute;inset:-8%;border-radius:28px;
+      border:1px solid rgba(232,93,138,.18);
+      animation:ripple1 3.5s ease-out infinite;
+      pointer-events:none;
+    }
+    @keyframes ripple1{
+      0%{opacity:.7;transform:scale(.92)}
+      100%{opacity:0;transform:scale(1.12)}
+    }
+    /* メインカード */
+    .hero-card-inner{
+      position:relative;z-index:2;
+      width:100%;height:100%;border-radius:28px;
+      background:linear-gradient(135deg,var(--grad-1),var(--grad-2));
+      padding:3px;
+      box-shadow:
+        0 0 50px rgba(232,93,138,.45),
+        0 0 100px rgba(232,93,138,.2),
+        0 0 150px rgba(244,160,68,.12);
+      animation:ringPulse 4s ease-in-out infinite;
+      box-sizing:border-box;
+    }
+    .hero-card-body{
+      width:100%;height:100%;border-radius:26px;
+      background:var(--deep);
+      display:flex;flex-direction:column;
+      align-items:center;justify-content:center;
+      gap:clamp(.6rem,1.5vw,1.2rem);
+      position:relative;overflow:hidden;
+      box-sizing:border-box;
+      padding:clamp(1.2rem,3vw,2.2rem);
+    }
+    /* 内部グロー */
+    .hero-card-body::before{
+      content:'';position:absolute;inset:0;
+      background:
+        radial-gradient(ellipse 70% 60% at 30% 25%,rgba(232,93,138,.13) 0%,transparent 60%),
+        radial-gradient(ellipse 50% 40% at 75% 80%,rgba(244,160,68,.09) 0%,transparent 55%);
+      pointer-events:none;
+    }
+    /* 集客塾 テキスト */
+    .hero-logo-kanji{
+      font-family:'Shippori Mincho',serif;
+      font-size:clamp(2rem,5vw,4rem);
+      font-weight:800;letter-spacing:.14em;
+      background:linear-gradient(135deg,var(--grad-1),var(--grad-2));
+      background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;
+      position:relative;z-index:1;line-height:1;
+      display:block;width:100%;text-align:center;
+    }
+    .hero-logo-en{
+      font-size:clamp(.55rem,1.2vw,.75rem);letter-spacing:.22em;text-transform:uppercase;
+      color:rgba(255,255,255,.3);position:relative;z-index:1;
+      display:block;width:100%;text-align:center;
+    }
+    /* 区切り線 */
+    .hero-card-divider{
+      width:clamp(40px,6vw,80px);height:1px;
+      background:linear-gradient(90deg,transparent,rgba(232,93,138,.5),transparent);
+      position:relative;z-index:1;
+    }
+    /* サブテキスト */
+    .hero-card-sub{
+      font-size:clamp(.58rem,1.1vw,.72rem);
+      letter-spacing:.1em;color:rgba(255,255,255,.38);
+      position:relative;z-index:1;
+      text-align:center;line-height:1.7;
+    }
+    /* バッジ */
+    .hero-card-badge{
+      display:inline-flex;align-items:center;gap:.4rem;
+      border:1px solid rgba(232,93,138,.35);border-radius:2rem;
+      padding:.3rem .85rem;
+      font-size:clamp(.52rem,1vw,.65rem);letter-spacing:.12em;
+      color:var(--grad-1);position:relative;z-index:1;
+      background:rgba(232,93,138,.06);
+    }
+    .hero-card-badge::before{content:'✦';font-size:.5rem}
+    /* 浮遊する数字カウンター装飾 */
+    .hero-float{
+      position:absolute;z-index:3;pointer-events:none;
+    }
+    .hero-float-item{
+      background:rgba(255,255,255,.06);
+      border:1px solid rgba(255,255,255,.1);
+      border-radius:12px;
+      padding:.4rem .7rem;
+      backdrop-filter:blur(8px);
+      -webkit-backdrop-filter:blur(8px);
+      display:flex;flex-direction:column;align-items:center;gap:.15rem;
+    }
+    .hero-float-val{
+      font-family:'DM Serif Display',serif;font-style:italic;
+      font-size:clamp(.9rem,1.8vw,1.3rem);font-weight:700;
+      background:linear-gradient(135deg,var(--grad-1),var(--grad-2));
+      background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;
+      line-height:1;
+    }
+    .hero-float-lbl{
+      font-size:clamp(.42rem,.8vw,.54rem);letter-spacing:.1em;
+      color:rgba(255,255,255,.35);white-space:nowrap;
+    }
+    .hero-float--tl{top:-8%;left:-12%;animation:floatA 5s ease-in-out infinite}
+    .hero-float--br{bottom:-8%;right:-12%;animation:floatB 5.5s ease-in-out infinite}
+    @keyframes floatA{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+    @keyframes floatB{0%,100%{transform:translateY(0)}50%{transform:translateY(8px)}}
+
+    /* スクロールヒント */
+    .hero-scroll{
+      position:relative;z-index:2;
+      display:flex;flex-direction:column;align-items:center;gap:.5rem;
+      padding-bottom:2.5rem;
+      animation:fadeUp .7s 1s both;
+    }
+    .hero-scroll span{font-size:.56rem;letter-spacing:.22em;color:rgba(255,255,255,.25)}
+    .scroll-line{width:1px;height:38px;background:linear-gradient(to bottom,rgba(255,255,255,.22),transparent);animation:scrollPulse 1.8s ease-in-out infinite}
+    @keyframes ringPulse{0%,100%{opacity:.92}50%{opacity:1}}
+
+    /* ════════════════════════
+       TICKER（流れるテキスト帯）
+    ════════════════════════ */
+    .ticker{
+      background:linear-gradient(135deg,var(--grad-1),var(--grad-2));
+      padding:.6rem 0;overflow:clip;width:100%;max-width:100%;
+    }
+    .ticker-inner{
+      display:flex;gap:2.5rem;white-space:nowrap;
+      animation:ticker 24s linear infinite;
+      will-change:transform;
+    }
+    .ticker-item{
+      font-size:.68rem;letter-spacing:.18em;color:rgba(255,255,255,.85);
+      display:flex;align-items:center;gap:.7rem;flex-shrink:0;
+    }
+    .ticker-dot{width:4px;height:4px;background:rgba(255,255,255,.5);border-radius:50%}
+
+    /* ════════════════════════
+       CONCEPT（課題提起）
+    ════════════════════════ */
+    #concept .inner{max-width:var(--col)}
+    .concept-text{
+      font-family:'Shippori Mincho',serif;
+      font-size:clamp(1rem,2.2vw,1.35rem);font-weight:600;line-height:2.1;
+      color:var(--ink);
+    }
+    .concept-text .line{display:block;margin-bottom:.1em}
+    .concept-text .line.heavy{font-weight:800;font-size:clamp(1.1rem,2.5vw,1.55rem)}
+    .concept-text .line.grad{
+      background:linear-gradient(135deg,var(--grad-1),var(--grad-2));
+      background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;
+    }
+    .concept-sub{
+      font-size:clamp(.82rem,1.5vw,.94rem);line-height:2.05;
+      color:rgba(26,26,46,.58);margin-top:2rem;
+    }
+    .concept-badge{
+      display:inline-flex;align-items:center;gap:.6rem;
+      margin-top:2rem;padding:.7rem 1.3rem;
+      background:var(--deep);border-radius:2rem;
+    }
+    .concept-badge .dot{width:8px;height:8px;border-radius:50%;background:var(--grad-1)}
+    .concept-badge span{font-size:.8rem;color:#fff;font-weight:600}
+
+    /* ════════════════════════
+       WORRIES（お悩み）
+    ════════════════════════ */
+    #worries{overflow:clip}
+    #worries .pain-row{
+      display:grid;grid-template-columns:1fr 1fr;gap:clamp(3rem,6vw,7rem);
+      align-items:flex-start;margin-top:3rem;
+      width:100%;box-sizing:border-box;
+    }
+    #worries .pain-row > *{min-width:0;box-sizing:border-box}
+    .pain-list{display:flex;flex-direction:column;gap:0}
+    .pain-item{
+      display:flex;gap:1.2rem;align-items:flex-start;
+      padding:1.4rem 0;border-bottom:1px solid var(--border);
+      opacity:0;transform:translateY(12px);transition:all .5s;
+    }
+    .pain-item:last-child{border-bottom:none}
+    .pain-item.visible{opacity:1;transform:translateY(0)}
+    .pain-num{
+      font-family:'DM Serif Display',serif;font-size:1.5rem;
+      font-style:italic;color:rgba(26,26,46,.14);line-height:1.1;
+      flex-shrink:0;min-width:2rem;padding-top:.05rem;
+    }
+    .pain-text{font-size:clamp(.85rem,1.5vw,.95rem);line-height:1.8;font-weight:600}
+
+    /* インサイトカード */
+    .insight-card{
+      background:var(--deep);border-radius:20px;padding:clamp(2rem,3.5vw,2.8rem);
+      position:relative;overflow:hidden;
+      width:100%;box-sizing:border-box;
+      opacity:0;transform:translateY(12px);transition:all .6s .1s;
+    }
+    .insight-card.visible{opacity:1;transform:translateY(0)}
+    .insight-card::after{
+      content:'';position:absolute;bottom:-60px;right:-60px;
+      width:160px;height:160px;border-radius:50%;
+      background:linear-gradient(135deg,var(--grad-1),var(--grad-2));opacity:.07;
+    }
+    .insight-card blockquote{
+      font-family:'Shippori Mincho',serif;
+      font-size:clamp(.95rem,1.8vw,1.2rem);font-weight:700;
+      color:#fff;line-height:1.75;margin-bottom:1.4rem;position:relative;z-index:1;
+    }
+    .insight-card blockquote::before{
+      content:'"';font-family:'DM Serif Display',serif;
+      font-size:3.5rem;color:var(--grad-1);line-height:.7;
+      display:block;margin-bottom:.4rem;
+    }
+    .insight-card p{font-size:clamp(.79rem,1.4vw,.88rem);color:rgba(255,255,255,.52);line-height:1.95;position:relative;z-index:1}
+    .insight-badge{
+      display:inline-flex;align-items:center;gap:.5rem;
+      margin-top:1.4rem;padding:.55rem 1rem;
+      background:rgba(232,93,138,.14);border:1px solid rgba(232,93,138,.3);
+      border-radius:2rem;position:relative;z-index:1;
+    }
+    .insight-badge .dot{width:7px;height:7px;border-radius:50%;background:var(--grad-1)}
+    .insight-badge span{font-size:.75rem;color:#fff;font-weight:600}
+
+    /* ════════════════════════
+       WHY（できない理由・交互レイアウト）
+    ════════════════════════ */
+    #why{background:var(--cream);overflow:clip;width:100%;max-width:100%}
+    .why-lead{max-width:var(--col)}
+    .alt-block{
+      display:grid;grid-template-columns:1fr 1fr;gap:clamp(2.5rem,5vw,6rem);
+      align-items:center;
+      padding:clamp(2.5rem,4vw,4rem) 0;
+      border-bottom:1px solid rgba(26,26,46,.07);
+      opacity:0;transform:translateY(16px);transition:all .6s;
+    }
+    .alt-block:last-child{border-bottom:none}
+    .alt-block.visible{opacity:1;transform:translateY(0)}
+    .alt-block.rev{direction:rtl}
+    .alt-block.rev>*{direction:ltr}
+
+    .alt-visual{
+      aspect-ratio:1;max-width:320px;width:100%;margin:0 auto;
+      border-radius:24px;background:var(--deep);
+      display:flex;align-items:center;justify-content:center;flex-direction:column;gap:.8rem;
+      position:relative;overflow:hidden;
+    }
+    .alt-visual::before{
+      content:'';position:absolute;inset:0;
+      background:linear-gradient(135deg,rgba(232,93,138,.07),rgba(244,160,68,.05));
+    }
+    .alt-visual .big-num{
+      font-family:'DM Serif Display',serif;font-style:italic;
+      font-size:clamp(4.5rem,9vw,8rem);line-height:.9;
+      background:linear-gradient(135deg,var(--grad-1),var(--grad-2));
+      background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;
+      position:relative;z-index:1;
+    }
+    .alt-visual .big-icon{font-size:clamp(1.8rem,3.5vw,2.8rem);position:relative;z-index:1}
+
+    .alt-text .tag{
+      font-size:.6rem;letter-spacing:.22em;text-transform:uppercase;
+      color:var(--grad-1);margin-bottom:.5rem;display:block;
+    }
+
+    /* ════════════════════════
+       CONCEPT ダイアグラム
+    ════════════════════════ */
+    .concept-grid{
+      display:grid;
+      grid-template-columns:1fr minmax(0,min(420px,45vw));
+      gap:clamp(2rem,5vw,5rem);
+      align-items:center;
+      min-width:0;width:100%;box-sizing:border-box;overflow:clip;
+    }
+    /* グリッドセルが親をはみ出さないよう強制 */
+    .concept-grid > *{
+      min-width:0;max-width:100%;box-sizing:border-box;overflow:clip;
+    }
+    .concept-diagram{
+      margin:0 auto;
+      max-width:100%;
+      width:100%;
+      overflow:clip;
+      box-sizing:border-box;
+      min-width:0;
+    }
+    .concept-diagram svg{
+      max-width:100%;
+      width:100%;
+      height:auto;
+      display:block;
+      -webkit-transform:translateZ(0);
+      transform:translateZ(0);
+    }
+    .diagram-caption{
+      text-align:center;margin-top:1.2rem;
+      font-family:'Shippori Mincho',serif;font-size:clamp(.82rem,1.8vw,.95rem);font-weight:700;
+      color:rgba(26,26,46,.65);
+    }
+    .diagram-caption strong{color:var(--grad-1)}
+
+    /* ════════════════════════
+       WHY モバイル用カード（スマホのみ表示）
+    ════════════════════════ */
+    /* WHY：全サイズでカード型 */
+    .alt-block{display:none!important;visibility:hidden!important}
+    .why-mobile-cards{
+      display:grid;
+      grid-template-columns:repeat(2,1fr);
+      gap:1.2rem;margin-top:2.5rem;
+      width:100%;max-width:100%;
+      box-sizing:border-box;overflow:clip;
+    }
+    .why-m-card{
+      background:#fff;border-radius:16px;padding:1.5rem 1.4rem;
+      border:1px solid rgba(26,26,46,.08);
+      display:flex;gap:.8rem;align-items:flex-start;
+      opacity:0;transform:translateY(12px);transition:all .5s;
+      box-sizing:border-box;width:100%;min-width:0;overflow:hidden;
+    }
+    .why-m-card.visible{opacity:1;transform:translateY(0)}
+    .why-m-num{
+      font-family:'DM Serif Display',serif;font-style:italic;
+      font-size:1.8rem;color:rgba(232,93,138,.25);line-height:1;
+      flex-shrink:0;min-width:1.8rem;
+    }
+    .why-m-body{min-width:0;flex:1;overflow:hidden}
+    .why-m-body .tag{font-size:.58rem;letter-spacing:.2em;text-transform:uppercase;color:var(--grad-1);display:block;margin-bottom:.3rem}
+    .why-m-body h3{font-family:'Shippori Mincho',serif;font-size:.95rem;font-weight:700;margin-bottom:.4rem;word-break:auto-phrase}
+    .why-m-body p{font-size:.8rem;line-height:1.8;color:rgba(26,26,46,.58);word-break:auto-phrase}
+    #services{background:var(--ivory);overflow:clip}
+    .svc-grid{
+      display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;
+      margin-top:3rem;
+    }
+    .svc-card{word-break:break-word;
+      padding:2rem 2.2rem;border:1px solid rgba(26,26,46,.09);
+      border-radius:18px;background:#fff;
+      transition:all .3s;
+      opacity:0;transform:translateY(12px);
+    }
+    .svc-card.visible{opacity:1;transform:translateY(0)}
+    .svc-card:hover{border-color:var(--grad-1);box-shadow:0 8px 28px rgba(232,93,138,.08);transform:translateY(-3px)}
+    .svc-icon{
+      width:42px;height:42px;border-radius:12px;
+      background:linear-gradient(135deg,rgba(232,93,138,.08),rgba(244,160,68,.08));
+      display:flex;align-items:center;justify-content:center;font-size:1.25rem;margin-bottom:.9rem;
+    }
+    .svc-card h3{font-family:'Shippori Mincho',serif;font-size:clamp(.9rem,1.5vw,1.02rem);font-weight:700;margin-bottom:.45rem}
+    .svc-card p{font-size:clamp(.74rem,1.2vw,.81rem);line-height:1.8;color:rgba(26,26,46,.56)}
+
+    /* ════════════════════════
+       PLANS（ダーク背景）
+    ════════════════════════ */
+    #plans{position:relative;overflow:clip}
+    #plans::before{
+      content:'';position:absolute;top:-200px;right:-200px;
+      width:min(600px,80vw);height:min(600px,80vw);border-radius:50%;
+      background:radial-gradient(circle,rgba(232,93,138,.09) 0%,transparent 70%);
+    }
+    .plans-grid{overflow:clip;
+      display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;
+      margin-top:3rem;
+    }
+    .plan-card{
+      border-radius:20px;overflow:hidden;
+      border:1px solid rgba(255,255,255,.08);
+      background:rgba(255,255,255,.03);
+      transition:all .3s;position:relative;
+      opacity:0;transform:translateY(14px);
+    }
+    .plan-card.visible{opacity:1;transform:translateY(0)}
+    .plan-card:hover{transform:translateY(-5px);box-shadow:0 16px 40px rgba(0,0,0,.25)}
+    .plan-card.featured{border-color:var(--grad-1);background:rgba(232,93,138,.06);box-shadow:0 6px 24px rgba(232,93,138,.14)}
+    .plan-card.featured::before{
+      content:'おすすめ';position:absolute;top:0;right:0;
+      background:linear-gradient(135deg,var(--grad-1),var(--grad-2));
+      color:#fff;font-size:.6rem;letter-spacing:.1em;
+      padding:.26rem .85rem;border-bottom-left-radius:12px;
+    }
+    .plan-head{padding:1.7rem 1.7rem 1.2rem;border-bottom:1px solid rgba(255,255,255,.07)}
+    .plan-name{font-family:'Shippori Mincho',serif;font-size:clamp(.92rem,1.8vw,1.12rem);font-weight:800;color:#fff;margin-bottom:.28rem}
+    .plan-desc{font-size:.7rem;color:rgba(255,255,255,.38)}
+    .plan-body{padding:1.4rem 1.7rem}
+    .plan-features{list-style:none;display:flex;flex-direction:column;gap:.7rem}
+    .plan-features li{font-size:clamp(.75rem,1.3vw,.83rem);color:rgba(255,255,255,.68);display:flex;align-items:flex-start;gap:.5rem;line-height:1.55}
+    .plan-features li::before{content:'✓';color:var(--grad-1);font-weight:700;flex-shrink:0;margin-top:1px}
+    .plans-note{margin-top:1.6rem;text-align:center;font-size:.72rem;color:rgba(255,255,255,.26)}
+
+    /* ════════════════════════
+       DIFFERENCE（比較表）
+    ════════════════════════ */
+    #difference{background:var(--ivory)}
+    .diff-wrap{
+      overflow:clip;
+      margin-top:2.5rem;border-radius:16px;
+      width:100%;box-sizing:border-box;
+    }
+    .diff-scroll-hint{display:none}
+    .diff-table{width:100%;border-radius:16px;overflow:hidden;border:1px solid rgba(26,26,46,.09);table-layout:fixed;box-sizing:border-box}
+    .diff-row{display:grid;grid-template-columns:22% 1fr 1.4fr;border-bottom:1px solid rgba(26,26,46,.06);opacity:0;transition:opacity .4s;width:100%;box-sizing:border-box}
+    .diff-row:last-child{border-bottom:none}
+    .diff-row.visible{opacity:1}
+    .diff-row.hdr{background:var(--deep)}
+    .diff-cell{padding:.75rem .8rem;font-size:clamp(.68rem,1.8vw,.8rem);color:rgba(26,26,46,.62);word-break:normal;overflow-wrap:break-word;min-width:0;}
+    .diff-cell.lbl{color:rgba(26,26,46,.36);font-size:.72rem}
+    .diff-cell.us{color:var(--ink);font-weight:700;border-left:2px solid var(--grad-1);background:rgba(232,93,138,.04)}
+    .diff-cell.hd{font-size:.65rem;letter-spacing:.12em;font-weight:600;color:rgba(255,255,255,.38)}
+    .diff-cell.hd.us-hd{color:var(--grad-1);border-left:2px solid var(--grad-1);background:rgba(232,93,138,.08)}
+    .chk{color:var(--grad-1)}
+
+    /* ════════════════════════
+       FLOW
+    ════════════════════════ */
+    #flow{background:var(--cream)}
+    .flow-list{max-width:100%;box-sizing:border-box;
+      max-width:600px;margin:3rem auto 0;
+      display:flex;flex-direction:column;
+    }
+    .flow-step{
+      display:grid;grid-template-columns:58px 1fr;gap:1.1rem;
+      opacity:0;transform:translateX(-12px);transition:all .5s;
+    }
+    .flow-step.visible{opacity:1;transform:translateX(0)}
+    .flow-left{display:flex;flex-direction:column;align-items:center}
+    .flow-num{
+      width:40px;height:40px;border-radius:50%;flex-shrink:0;
+      background:linear-gradient(135deg,var(--grad-1),var(--grad-2));
+      color:#fff;font-family:'DM Serif Display',serif;font-size:1.05rem;
+      display:flex;align-items:center;justify-content:center;
+    }
+    .flow-line{width:2px;flex:1;min-height:28px;background:linear-gradient(to bottom,rgba(232,93,138,.3),transparent)}
+    .flow-step:last-child .flow-line{display:none}
+    .flow-content{padding-bottom:1.8rem}
+    .flow-content h3{font-family:'Shippori Mincho',serif;font-size:clamp(.87rem,1.5vw,.98rem);font-weight:700;margin-bottom:.28rem}
+    .flow-content p{font-size:clamp(.76rem,1.3vw,.82rem);line-height:1.85;color:rgba(26,26,46,.56)}
+
+    /* ════════════════════════
+       INSTAGRAM
+    ════════════════════════ */
+    #insta-feed{background:var(--ivory)}
+    .insta-handle-link{
+      display:inline-flex;align-items:center;gap:.5rem;
+      font-size:.78rem;color:rgba(26,26,46,.42);text-decoration:none;
+      margin-top:.8rem;transition:color .2s;
+    }
+    .insta-handle-link:hover{color:var(--grad-1)}
+    .insta-grid{
+      display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;
+      margin-top:2.5rem;
+    }
+    .insta-embed-wrap{
+      background:var(--cream);border-radius:14px;overflow:hidden;
+      border:1px solid rgba(26,26,46,.08);
+      display:flex;flex-direction:column;align-items:center;min-height:400px;position:relative;
+    }
+    .insta-embed-wrap .instagram-media{margin:0!important;min-width:100%!important;max-width:100%!important;border:none!important}
+    .insta-placeholder{
+      display:flex;flex-direction:column;align-items:center;justify-content:center;
+      gap:.5rem;padding:2rem;text-align:center;flex:1;
+      color:rgba(26,26,46,.3);font-size:.76rem;line-height:1.7;
+    }
+    .insta-placeholder .ph-icon{font-size:1.8rem;opacity:.28}
+    .insta-del-btn{
+      position:absolute;top:.6rem;right:.6rem;width:24px;height:24px;
+      border-radius:50%;background:rgba(232,93,138,.85);color:#fff;
+      border:none;cursor:pointer;font-size:.72rem;
+      display:flex;align-items:center;justify-content:center;
+      opacity:0;transition:opacity .2s;z-index:5;
+    }
+    .insta-embed-wrap:hover .insta-del-btn{opacity:1}
+    .insta-url-box{
+      max-width:580px;margin:2rem auto 0;
+      background:var(--cream);border-radius:16px;padding:1.5rem 1.8rem;
+      border:1px dashed rgba(26,26,46,.14);text-align:center;
+    }
+    .insta-url-box p{font-size:.78rem;color:rgba(26,26,46,.5);margin-bottom:.8rem;line-height:1.75}
+    .insta-row{display:flex;gap:.6rem;flex-wrap:wrap;justify-content:center}
+    .insta-input{
+      flex:1;min-width:min(220px,100%);padding:.58rem 1rem;
+      border-radius:2rem;border:1px solid rgba(26,26,46,.12);
+      font-size:.78rem;font-family:'Noto Serif JP',serif;outline:none;
+      background:#fff;transition:border-color .2s;
+    }
+    .insta-input:focus{border-color:var(--grad-1)}
+    .insta-add{
+      padding:.58rem 1.3rem;border-radius:2rem;border:none;cursor:pointer;
+      background:linear-gradient(135deg,var(--grad-1),var(--grad-2));
+      color:#fff;font-size:.76rem;font-family:'Noto Serif JP',serif;white-space:nowrap;
+      transition:opacity .2s;
+    }
+    .insta-add:hover{opacity:.88}
+    .insta-msg{margin-top:.55rem;font-size:.73rem;color:var(--grad-1);min-height:1em;text-align:center}
+    .insta-footer{text-align:center;margin-top:2rem}
+    .insta-profile-btn{
+      display:inline-flex;align-items:center;gap:.5rem;padding:.78rem 2rem;
+      background:linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);
+      color:#fff;border-radius:3rem;text-decoration:none;font-size:.82rem;
+      letter-spacing:.05em;transition:transform .2s,box-shadow .2s;
+    }
+    .insta-profile-btn:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(131,58,180,.28)}
+
+    /* ════════════════════════
+       FUTURE（ダーク）
+    ════════════════════════ */
+    #future{position:relative;overflow:clip}
+    .future-grid{overflow:clip;
+      display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem;
+      margin-top:3rem;
+    }
+    .future-card{
+      padding:1.8rem;border-radius:16px;
+      border:1px solid rgba(255,255,255,.07);background:rgba(255,255,255,.03);
+      position:relative;overflow:hidden;
+      transition:all .3s;opacity:0;transform:translateY(12px);
+    }
+    .future-card.visible{opacity:1;transform:translateY(0)}
+    .future-card:hover{transform:translateY(-3px);background:rgba(255,255,255,.05);border-color:rgba(232,93,138,.28)}
+    .future-card::before{content:'';position:absolute;top:0;left:0;width:100%;height:2px;background:linear-gradient(135deg,var(--grad-1),var(--grad-2))}
+    .future-icon{font-size:1.5rem;margin-bottom:.75rem}
+    .future-card h3{font-family:'Shippori Mincho',serif;font-size:clamp(.87rem,1.5vw,.98rem);font-weight:700;color:#fff;margin-bottom:.45rem}
+    .future-card p{font-size:clamp(.74rem,1.2vw,.81rem);line-height:1.85;color:rgba(255,255,255,.46)}
+
+    /* ════════════════════════
+       CTA
+    ════════════════════════ */
+    #cta{background:var(--ivory);text-align:center;overflow:clip}
+    .cta-cards{
+      width:100%;box-sizing:border-box;overflow:hidden;
+      display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;
+      max-width:min(700px,90vw);margin:3rem auto 0;
+    }
+    .cta-card{
+      padding:2rem 1.6rem;background:#fff;
+      border:1px solid rgba(26,26,46,.08);border-radius:18px;
+      transition:all .3s;width:100%;box-sizing:border-box;
+      min-width:0;overflow:clip;
+    }
+    .cta-card:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgba(0,0,0,.06);border-color:rgba(232,93,138,.2)}
+    .cta-card-icon{font-size:1.7rem;margin-bottom:.75rem}
+    .cta-card h3{font-family:'Shippori Mincho',serif;font-size:.96rem;font-weight:700;margin-bottom:.55rem}
+    .cta-card p{font-size:.77rem;color:rgba(26,26,46,.5);margin-bottom:1.2rem;line-height:1.8}
+    .line-btn-wrap{display:flex;justify-content:center}
+    .line-btn-wrap img{height:38px}
+    .insta-btn{
+      display:inline-flex;align-items:center;gap:.45rem;padding:.62rem 1.3rem;
+      background:linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);
+      color:#fff;border-radius:2rem;text-decoration:none;font-size:.76rem;
+      letter-spacing:.04em;transition:transform .2s;
+      max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+    }
+    .insta-btn:hover{transform:translateY(-2px)}
+    .email-link{
+      color:var(--grad-1);text-decoration:none;font-size:.77rem;
+      border-bottom:1px solid rgba(232,93,138,.3);padding-bottom:1px;
+      word-break:break-all;transition:border-color .2s;
+    }
+    .email-link:hover{border-color:var(--grad-1)}
+    .cta-note{margin-top:1.4rem;font-size:.68rem;color:rgba(26,26,46,.28)}
+
+    /* ════════════════════════
+       FOOTER
+    ════════════════════════ */
+    footer{
+      background:var(--deep);color:rgba(255,255,255,.28);
+      padding:2.5rem clamp(1.4rem,4vw,3.5rem);
+      display:flex;align-items:center;justify-content:space-between;
+      font-size:.68rem;letter-spacing:.05em;flex-wrap:wrap;gap:1rem;
+    }
+    .footer-logo-link{text-decoration:none;display:flex;flex-direction:column;gap:2px}
+    .footer-logo{
+      font-family:'Shippori Mincho',serif;font-size:1.05rem;font-weight:800;
+      background:linear-gradient(135deg,var(--grad-1),var(--grad-2));
+      background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;
+    }
+    .footer-logo-sub{font-size:.52rem;letter-spacing:.18em;color:rgba(255,255,255,.22);text-transform:uppercase}
+    footer a{color:rgba(255,255,255,.28);text-decoration:none}
+    footer a:hover{color:rgba(255,255,255,.6)}
+
+    /* ════════════════════════
+       KEYFRAMES
+    ════════════════════════ */
+    @keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes scrollPulse{0%,100%{opacity:.28;transform:scaleY(1)}50%{opacity:.65;transform:scaleY(1.2)}}
+    @keyframes ticker{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+
+    /* ════════════════════════
+       RESPONSIVE
+    ════════════════════════ */
+    /* ─────────────────────────────────────
+       タブレット〜小デスクトップ (〜1020px)
+       iPad Pro 12.9" (1024px) / 一般タブレット
+    ───────────────────────────────────── */
+    /* ═══════════════════════════════════════════════════
+       RESPONSIVE BREAKPOINTS  (幅のみ、orientation不使用)
+    ═══════════════════════════════════════════════════ */
+
+    /* ─── ≤1200px: 中型デスクトップ・タブレット横 ─── */
+    @media(max-width:1200px){
+      .hero-logo-card{width:clamp(220px,24vw,320px)}
+    }
+
+    /* ─── ≤1024px: タブレット全般（iPad横含む）─── */
+    @media(max-width:1024px){
+      :root{--nav-h:60px}
+      .nav-links,.nav-cta{display:none}
+      .hamburger{display:flex}
+      nav{padding:0 clamp(1.2rem,3vw,2.2rem)}
+      .sec{padding:clamp(3.5rem,7vw,6rem) clamp(1.4rem,4vw,2.5rem)}
+      #hero{padding:var(--nav-h) clamp(1.4rem,4vw,2.5rem) 0}
+      /* ヒーロー：縦積み・中央寄せ */
+      .hero-inner{
+        display:flex!important;flex-direction:column;
+        align-items:center;justify-content:center;
+        text-align:center;gap:1.8rem;
+      }
+      .hero-text{text-align:center}
+      .hero-body{margin:0 auto 2rem}
+      .hero-btns{justify-content:center}
+      .hero-logos{
+        flex-direction:row!important;flex-wrap:wrap;
+        max-width:min(480px,88vw);gap:clamp(.8rem,3vw,1.8rem);
+      }
+      .hero-logo-ring{width:clamp(110px,14vw,160px);height:clamp(90px,12vw,135px)}
+      /* Worries */
+      #worries .pain-row{grid-template-columns:1fr;gap:2rem}
+      /* コンセプト */
+      .concept-grid{grid-template-columns:1fr!important;gap:1.5rem}
+      .concept-diagram{max-width:min(360px,78vw)!important;width:100%!important;margin:1.5rem auto 0!important;min-width:0}
+      /* WHY：1列 */
+      .why-mobile-cards{grid-template-columns:1fr}
+      /* サービス */
+      .svc-grid{grid-template-columns:repeat(2,1fr)}
+      /* プラン */
+      .plans-grid{max-width:520px;grid-template-columns:1fr;margin:3rem auto 0}
+      /* 比較表 */
+      .diff-wrap{overflow:clip}
+      /* フロー */
+      .flow-list{max-width:100%;box-sizing:border-box;max-width:560px;margin:0 auto;padding:0}
+      /* インスタ */
+      .insta-grid{grid-template-columns:repeat(2,1fr)}
+      /* フューチャー */
+      .future-grid{overflow:clip;grid-template-columns:repeat(2,1fr)}
+      /* CTA：タブレットでも1列・中央揃え */
+      .cta-cards{grid-template-columns:1fr!important;max-width:min(480px,88vw)!important;margin:2.5rem auto 0!important}
+      /* フッター */
+      footer{flex-direction:column;text-align:center;gap:.8rem}
+      .sec-label .en{font-size:clamp(3rem,7vw,5rem)}
+      .diag-input-row{flex-wrap:wrap}
+    }
+
+    /* ─── ≤900px: タブレット縦 + スマートフォン ─── */
+    @media(max-width:900px){
+      :root{--nav-h:56px}
+      nav{padding:0 1.1rem}
+      .sec{padding:clamp(3rem,8vw,5rem) 1.1rem}
+      #hero{padding:var(--nav-h) 1.1rem 0}
+      .hero-inner{display:flex!important;flex-direction:column;align-items:center;text-align:center}
+      .hero-text{text-align:center}
+      .hero-body{margin:0 auto 2rem}
+      .hero-btns{justify-content:center}
+      /* WHY 1列 */
+      .why-mobile-cards{grid-template-columns:1fr}
+      .hero-logo-card{width:clamp(190px,55vw,260px)}
+      .hero-float--tl{top:-6%;left:-8%}
+      .hero-float--br{bottom:-6%;right:-8%}
+      .hero-title{font-size:clamp(2rem,6.5vw,2.8rem)}
+      #worries .pain-row{grid-template-columns:1fr;gap:1.8rem}
+      .concept-diagram{max-width:min(300px,82vw)!important;min-width:0}
+      .svc-grid{grid-template-columns:1fr}
+      .future-grid{overflow:clip;grid-template-columns:1fr}
+      .cta-cards{grid-template-columns:1fr!important;max-width:min(440px,86vw)!important;margin:2rem auto 0!important}
+      .sec-label .en{font-size:clamp(2.8rem,8vw,4.5rem)}
+      .diag-input-row{flex-direction:column;align-items:stretch}
+      .diag-input{min-width:0;width:100%}
+      .diag-btn{width:100%;text-align:center}
+    }
+
+    /* ─── ≤768px: スマートフォン ─── */
+    @media(max-width:768px){
+      :root{--nav-h:54px}
+      nav{padding:0 1rem}
+      .sec{padding:clamp(2.8rem,8vw,4.5rem) 1rem}
+      #hero{padding:var(--nav-h) 1rem 0}
+      .hero-logo-card{width:clamp(180px,58vw,240px)}
+      .hero-float-item{padding:.3rem .5rem}
+      .hero-logos{gap:clamp(.5rem,2.5vw,1rem)}
+      .hero-title{font-size:clamp(1.9rem,7.5vw,2.5rem)}
+      .svc-grid{grid-template-columns:1fr}
+      .insta-grid{grid-template-columns:1fr}
+      .future-grid{overflow:clip;grid-template-columns:1fr}
+      .cta-cards{grid-template-columns:1fr!important;max-width:min(400px,92vw)!important}
+      .sec-label .en{font-size:clamp(2.5rem,9vw,4rem)}
+      #worries .pain-row{grid-template-columns:1fr;gap:1.6rem}
+      .concept-grid{grid-template-columns:1fr!important;gap:1rem}
+      .concept-diagram{max-width:min(320px,88vw)!important;width:min(320px,88vw)!important;margin:1.2rem auto 0!important;min-width:0}
+    }
+
+    /* ─── ≤430px: 小型スマホ ─── */
+    @media(max-width:430px){
+      :root{--nav-h:52px}
+      .sec{padding:clamp(2.5rem,7vw,4rem) .9rem}
+      #hero{padding:var(--nav-h) .9rem 0}
+      .btn-group{flex-direction:column;align-items:center}
+      .btn-primary,.btn-outline-white{width:100%;max-width:260px;justify-content:center}
+      .hero-logo-card{width:clamp(170px,62vw,220px)}
+      .hero-logo-kanji{font-size:clamp(1.5rem,7vw,2.2rem)!important}
+      .hero-float--tl{top:-4%;left:-5%}
+      .hero-float--br{bottom:-4%;right:-5%}
+      .concept-diagram{max-width:min(240px,84vw)!important;min-width:0}
+      .sec-label .en{font-size:clamp(2.2rem,9vw,3.2rem)}
+      .diag-metrics{grid-template-columns:repeat(3,1fr);gap:.4rem}
+      .diag-metric-card{padding:.7rem .4rem}
+      .diag-metric-val{font-size:1.2rem}
+      .diag-metric-label{font-size:.58rem}
+    }
+    /* ─── safe-area-inset: ノッチ / Dynamic Island 対応 ─── */
+    @supports(padding:max(0px)){
+      nav{
+        padding-left:max(clamp(1.4rem,4vw,3.5rem), env(safe-area-inset-left));
+        padding-right:max(clamp(1.4rem,4vw,3.5rem), env(safe-area-inset-right));
+      }
+      .sec{
+        padding-left:max(clamp(1.4rem,5vw,3.5rem), env(safe-area-inset-left));
+        padding-right:max(clamp(1.4rem,5vw,3.5rem), env(safe-area-inset-right));
+      }
+      @media(max-width:900px){
+        .sec{
+          padding-left:max(1.1rem, env(safe-area-inset-left));
+          padding-right:max(1.1rem, env(safe-area-inset-right));
+        }
+        nav{
+          padding-left:max(1rem, env(safe-area-inset-left));
+          padding-right:max(1rem, env(safe-area-inset-right));
+        }
+      }
+      @media(max-width:768px){
+        .sec{
+          padding-left:max(1.1rem, env(safe-area-inset-left));
+          padding-right:max(1.1rem, env(safe-area-inset-right));
+        }
+        nav{
+          padding-left:max(1rem, env(safe-area-inset-left));
+          padding-right:max(1rem, env(safe-area-inset-right));
+        }
+      }
+      footer{
+        padding-bottom:max(1.5rem, env(safe-area-inset-bottom));
+      }
+    }
+
+        /* ════════════════════════
+       INSTAGRAM 診断セクション
+    ════════════════════════ */
+    #diagnosis{background:var(--cream)}
+
+    .diag-input-wrap{
+      background:#fff;border-radius:20px;padding:1.6rem 1.8rem;
+      border:1px solid rgba(26,26,46,.09);
+      box-shadow:0 4px 20px rgba(0,0,0,.05);
+      margin-bottom:1.2rem;
+    }
+    .diag-input-row{
+      display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;
+    }
+    .diag-input-icon{font-size:1.4rem;flex-shrink:0}
+    .diag-input{
+      flex:1;min-width:200px;padding:.75rem 1.1rem;
+      border-radius:2rem;border:1.5px solid rgba(26,26,46,.13);
+      font-size:.82rem;font-family:'Noto Serif JP',serif;
+      outline:none;transition:border-color .2s;background:#fff;
+      -webkit-appearance:none;appearance:none;
+    }
+    .diag-input:focus{border-color:var(--grad-1)}
+    .diag-btn{
+      padding:.75rem 1.6rem;border-radius:2rem;border:none;cursor:pointer;
+      background:linear-gradient(135deg,var(--grad-1),var(--grad-2));
+      color:#fff;font-size:.82rem;font-family:'Noto Serif JP',serif;
+      letter-spacing:.06em;white-space:nowrap;flex-shrink:0;
+      transition:transform .2s,box-shadow .2s;
+      -webkit-appearance:none;appearance:none;
+    }
+    .diag-btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(232,93,138,.35)}
+    .diag-btn:active{transform:translateY(0)}
+    .diag-hint{font-size:.68rem;color:rgba(26,26,46,.38);margin-top:.6rem;padding-left:.4rem}
+
+    /* ローディング */
+    .diag-loading{
+      display:none;align-items:center;justify-content:center;gap:.8rem;
+      padding:2rem;color:var(--grad-1);font-size:.82rem;
+    }
+    .diag-loading.active{display:flex}
+    .diag-spinner{
+      width:24px;height:24px;border-radius:50%;flex-shrink:0;
+      border:3px solid rgba(232,93,138,.2);
+      border-top-color:var(--grad-1);
+      animation:spin .8s linear infinite;
+    }
+    @keyframes spin{to{-webkit-transform:rotate(360deg);transform:rotate(360deg)}}
+
+    /* エラー */
+    .diag-error{
+      display:none;padding:.9rem 1.2rem;border-radius:12px;
+      background:rgba(232,93,138,.08);border:1px solid rgba(232,93,138,.25);
+      color:var(--grad-1);font-size:.8rem;line-height:1.7;margin-bottom:1rem;
+    }
+    .diag-error.active{display:block}
+
+    /* 結果パネル */
+    .diag-result{display:none}
+    .diag-result.active{display:block}
+
+    /* プロフィール */
+    .diag-profile{
+      background:#fff;border-radius:18px;padding:1.4rem 1.6rem;
+      border:1px solid rgba(26,26,46,.07);
+      display:flex;align-items:center;gap:1.2rem;
+      margin-bottom:1rem;
+    }
+    .diag-avatar{
+      width:56px;height:56px;border-radius:50%;flex-shrink:0;
+      background:linear-gradient(135deg,var(--grad-1),var(--grad-2));
+      display:flex;align-items:center;justify-content:center;
+      font-size:1.5rem;
+    }
+    .diag-handle{font-weight:700;font-size:.95rem;letter-spacing:.04em;color:var(--ink)}
+    .diag-account-type{font-size:.68rem;color:rgba(26,26,46,.4);letter-spacing:.1em;margin-top:2px}
+
+    /* メトリクスグリッド */
+    .diag-metrics{
+      display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-bottom:1rem;
+    }
+    .diag-metric-card{
+      background:#fff;border-radius:16px;padding:1.1rem .9rem;text-align:center;
+      border:1px solid rgba(26,26,46,.07);
+      transition:transform .2s;
+    }
+    .diag-metric-card:hover{transform:translateY(-2px)}
+    .diag-metric-val{
+      font-family:'DM Serif Display',serif;font-style:italic;
+      font-size:clamp(1.4rem,3vw,2rem);line-height:1;
+      background:linear-gradient(135deg,var(--grad-1),var(--grad-2));
+      -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+      display:block;margin-bottom:.3rem;
+    }
+    .diag-metric-label{font-size:.62rem;letter-spacing:.1em;color:rgba(26,26,46,.45);line-height:1.4}
+
+    /* スコアバー */
+    .diag-scores{
+      background:#fff;border-radius:18px;padding:1.4rem 1.6rem;
+      border:1px solid rgba(26,26,46,.07);margin-bottom:1rem;
+    }
+    .diag-scores-title{
+      font-family:'Shippori Mincho',serif;font-size:.88rem;font-weight:700;
+      margin-bottom:1rem;color:var(--ink);
+    }
+    .diag-score-item{margin-bottom:.9rem}
+    .diag-score-item:last-child{margin-bottom:0}
+    .diag-score-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:.35rem}
+    .diag-score-name{font-size:.75rem;color:rgba(26,26,46,.7)}
+    .diag-score-pct{font-size:.72rem;font-weight:700;color:var(--grad-1)}
+    .diag-score-track{
+      height:7px;background:rgba(26,26,46,.07);border-radius:4px;overflow:hidden;
+    }
+    .diag-score-fill{
+      height:100%;border-radius:4px;
+      background:linear-gradient(90deg,var(--grad-1),var(--grad-2));
+      transition:width .8s cubic-bezier(.4,0,.2,1);
+      width:0%;
+    }
+
+    /* アドバイス */
+    .diag-advice{
+      background:var(--deep);border-radius:18px;padding:1.5rem 1.6rem;
+      margin-bottom:1.2rem;
+    }
+    .diag-advice-title{
+      font-family:'Shippori Mincho',serif;font-size:.9rem;font-weight:700;
+      color:#fff;margin-bottom:.9rem;display:flex;align-items:center;gap:.4rem;
+    }
+    .diag-advice-list{list-style:none;display:flex;flex-direction:column;gap:.65rem}
+    .diag-advice-list li{
+      font-size:.78rem;color:rgba(255,255,255,.7);line-height:1.7;
+      display:flex;align-items:flex-start;gap:.5rem;
+    }
+    .diag-advice-list li::before{
+      content:'→';color:var(--grad-1);flex-shrink:0;margin-top:.05em;
+    }
+
+    /* CTA */
+    .diag-cta{
+      background:linear-gradient(135deg,rgba(232,93,138,.08),rgba(244,160,68,.06));
+      border:1px solid rgba(232,93,138,.2);
+      border-radius:18px;padding:1.4rem 1.6rem;text-align:center;
+    }
+    .diag-cta-text{font-size:.8rem;color:rgba(26,26,46,.6);margin-bottom:1rem;line-height:1.7}
+
+  </style>
+</head>
+<body>
+
+<!-- ══ NAV ══ -->
+<nav id="navbar" class="">
+  <a href="https://kousuke-91.github.io/shukyakujuku/#hero" class="nav-brand">
+    <span class="nav-brand-ja">集客塾</span>
+    <span class="nav-brand-en">Shukyaku Juku</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="https://kousuke-91.github.io/shukyakujuku/#concept" class=""><span class="en">Concept</span><span class="ja">コンセプト</span></a></li>
+    <li><a href="https://kousuke-91.github.io/shukyakujuku/#worries" class=""><span class="en">Worries</span><span class="ja">お悩み</span></a></li>
+    <li><a href="https://kousuke-91.github.io/shukyakujuku/#services" class=""><span class="en">Services</span><span class="ja">サービス</span></a></li>
+    <li><a href="https://kousuke-91.github.io/shukyakujuku/#plans" class=""><span class="en">Plans</span><span class="ja">プラン</span></a></li>
+    <li><a href="https://kousuke-91.github.io/shukyakujuku/#diagnosis"><span class="en">Diagnosis</span><span class="ja">インスタ診断</span></a></li>
+    <li><a href="https://kousuke-91.github.io/shukyakujuku/#cta"><span class="en">Contact</span><span class="ja">お問い合わせ</span></a></li>
+  </ul>
+  <a href="https://kousuke-91.github.io/shukyakujuku/#cta" class="nav-cta btn">
+    <span class="en">Free Consultation</span>
+    <span class="ja">無料相談</span>
+  </a>
+  <div class="hamburger" id="hamburger" onclick="toggleDrawer()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- ══ MOBILE DRAWER ══ -->
+<div class="mobile-drawer" id="mobileDrawer">
+  <button class="close-btn" onclick="toggleDrawer()">×</button>
+  <a href="https://kousuke-91.github.io/shukyakujuku/#concept" onclick="toggleDrawer()"><span class="en">Concept</span><span class="ja">コンセプト</span></a>
+  <a href="https://kousuke-91.github.io/shukyakujuku/#worries" onclick="toggleDrawer()"><span class="en">Worries</span><span class="ja">お悩み</span></a>
+  <a href="https://kousuke-91.github.io/shukyakujuku/#services" onclick="toggleDrawer()"><span class="en">Services</span><span class="ja">サービス</span></a>
+  <a href="https://kousuke-91.github.io/shukyakujuku/#plans" onclick="toggleDrawer()"><span class="en">Plans</span><span class="ja">プラン</span></a>
+  <a href="https://kousuke-91.github.io/shukyakujuku/#flow" onclick="toggleDrawer()"><span class="en">Flow</span><span class="ja">ご利用の流れ</span></a>
+  <a href="https://kousuke-91.github.io/shukyakujuku/#diagnosis" onclick="toggleDrawer()"><span class="en">Diagnosis</span><span class="ja">インスタ診断</span></a>
+  <a href="https://kousuke-91.github.io/shukyakujuku/#cta" onclick="toggleDrawer()" class="drawer-cta"><span class="en">Free Consultation</span><span class="ja">無料相談はこちら</span></a>
+</div>
+
+<!-- ══ FAB ══ -->
+<button id="scrollTop" onclick="window.scrollTo({top:0,behavior:&#39;smooth&#39;})" aria-label="トップに戻る" class="">↑</button>
+
+<!-- ══════════════════════════
+  HERO
+══════════════════════════ -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-waves">
+    <svg viewBox="0 0 1440 320" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,200 C200,140 400,260 600,180 C800,100 1000,220 1200,160 C1350,115 1420,170 1440,160 L1440,320 L0,320Z" fill="url(#wg1)"></path>
+      <path d="M0,250 C300,190 500,300 750,230 C950,175 1150,270 1440,210 L1440,320 L0,320Z" fill="url(#wg2)" opacity=".5"></path>
+      <defs>
+        <lineargradient id="wg1" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="#e85d8a" stop-opacity=".25"></stop>
+          <stop offset="100%" stop-color="#f4a044" stop-opacity=".15"></stop>
+        </lineargradient>
+        <lineargradient id="wg2" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="#f4a044" stop-opacity=".15"></stop>
+          <stop offset="100%" stop-color="#e85d8a" stop-opacity=".1"></stop>
+        </lineargradient>
+      </defs>
+    </svg>
+  </div>
+
+  <div class="hero-inner">
+    <div class="hero-text">
+      <div class="eyebrow">塾・スクール専門 Instagram集客パートナー</div>
+      <h1 class="hero-title">
+        <span class="eyebrow-line">頑張っても問い合わせが来ない——</span>
+        インスタで<br><span class="accent">集客できる</span><br>仕組みを、<br>一緒に作ります。
+      </h1>
+      <p class="hero-body">その原因は「投稿」ではなく「設計」の不在です。集客塾は、塾・スクール専門の集客パートナーとして、アカウント設計から問い合わせ導線まで丸ごと伴走します。</p>
+      <div class="hero-btns">
+        <div class="btn-group">
+          <a href="https://kousuke-91.github.io/shukyakujuku/#cta" class="btn btn-primary">無料相談を申し込む</a>
+          <a href="https://kousuke-91.github.io/shukyakujuku/#services" class="btn btn-outline-white">サービスを見る</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-logo-card">
+        <!-- 浮遊バッジ：左上 -->
+        <div class="hero-float hero-float--tl">
+          <div class="hero-float-item">
+            <span class="hero-float-val">+340%</span>
+            <span class="hero-float-lbl">フォロワー増加</span>
+          </div>
+        </div>
+        <!-- メインカード -->
+        <div class="hero-card-inner">
+          <div class="hero-card-body">
+            <div class="hero-logo-kanji">集客塾</div>
+            <div class="hero-card-divider"></div>
+            <div class="hero-card-sub">塾・スクール専門<br>Instagram集客パートナー</div>
+            <div class="hero-logo-en">Shukyaku Juku</div>
+            <div class="hero-card-badge">Instagram Growth</div>
+          </div>
+        </div>
+        <!-- 浮遊バッジ：右下 -->
+        <div class="hero-float hero-float--br">
+          <div class="hero-float-item">
+            <span class="hero-float-val">月3件+</span>
+            <span class="hero-float-lbl">問い合わせ獲得</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-scroll">
+    <span>SCROLL</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ══ TICKER ══ -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-inner">
+    <span class="ticker-item">塾・スクール専門<span class="ticker-dot"></span></span>
+    <span class="ticker-item">Instagram集客設計<span class="ticker-dot"></span></span>
+    <span class="ticker-item">無料相談受付中<span class="ticker-dot"></span></span>
+    <span class="ticker-item">問い合わせ導線設計<span class="ticker-dot"></span></span>
+    <span class="ticker-item">月次面談サポート<span class="ticker-dot"></span></span>
+    <span class="ticker-item">教育現場経験あり<span class="ticker-dot"></span></span>
+    <span class="ticker-item">塾・スクール専門<span class="ticker-dot"></span></span>
+    <span class="ticker-item">Instagram集客設計<span class="ticker-dot"></span></span>
+    <span class="ticker-item">無料相談受付中<span class="ticker-dot"></span></span>
+    <span class="ticker-item">問い合わせ導線設計<span class="ticker-dot"></span></span>
+    <span class="ticker-item">月次面談サポート<span class="ticker-dot"></span></span>
+    <span class="ticker-item">教育現場経験あり<span class="ticker-dot"></span></span>
+  </div>
+</div>
+
+<!-- ══════════════════════════
+  CONCEPT
+══════════════════════════ -->
+<section id="concept" class="sec sec-ivory">
+  <div class="inner-wide">
+    <div class="sec-label">
+      <span class="en">Concept</span>
+      <span class="ja">コンセプト</span>
+    </div>
+    <div class="concept-grid">
+      <div class="inner" style="max-width:var(--col);margin:0">
+        <p class="concept-text">
+          <span class="line">インスタを始めたのに、</span>
+          <span class="line">問い合わせが来ない——</span>
+          <span class="line heavy grad">その原因は、「設計」の不在です。</span>
+        </p>
+        <p class="concept-sub">どれだけ投稿を頑張っても、「誰に・何を・どう届けるか」という設計がなければ、集客には繋がりません。集客塾は、塾・スクールに特化した集客パートナーとして、アカウント設計から問い合わせ導線まで、一緒に仕組みを作ります。</p>
+        <div class="concept-badge">
+          <span class="dot"></span>
+          <span>塾・スクール専門の集客設計パートナー</span>
+        </div>
+        <div style="margin-top:2rem">
+          <a href="https://kousuke-91.github.io/shukyakujuku/#worries" class="btn btn-outline">お悩みを見る</a>
+        </div>
+      </div>
+
+      <!-- 円形ダイアグラム -->
+      <div class="concept-diagram">
+        <!--
+          元デザイン踏襲：中央グラデーション円＋ダッシュ線＋白ノード円
+          中心 (250,250)、外周ノードは半径140の正五角形
+          角度: 270°(上)、342°(右上)、54°(右下)、126°(左下)、198°(左上)
+            上    → (250, 110)
+            右上  → (383, 207)
+            右下  → (332, 363)
+            左下  → (168, 363)
+            左上  → (117, 207)
+        -->
+        <svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg" style="width:100%;display:block;margin:0 auto">
+          <defs>
+            <lineargradient id="diagGrad" x1="0" y1="0" x2="500" y2="500" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#e85d8a"></stop>
+              <stop offset="100%" stop-color="#f4a044"></stop>
+            </lineargradient>
+            <lineargradient id="diagGradH" x1="0" y1="250" x2="500" y2="250" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#e85d8a" stop-opacity=".8"></stop>
+              <stop offset="100%" stop-color="#f4a044" stop-opacity=".8"></stop>
+            </lineargradient>
+            <filter id="glow">
+              <fegaussianblur stdDeviation="6" result="blur"></fegaussianblur>
+              <femerge><femergenode in="blur"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge>
+            </filter>
+            <filter id="nodeShadow">
+              <fedropshadow dx="0" dy="3" stdDeviation="6" flood-color="#e85d8a" flood-opacity=".2"></fedropshadow>
+            </filter>
+          </defs>
+
+          <!-- コネクター線 -->
+          <line x1="250" y1="250" x2="250" y2="110" stroke="url(#diagGradH)" stroke-width="2.5" stroke-dasharray="6 4" opacity=".7"></line>
+          <line x1="250" y1="250" x2="383" y2="207" stroke="url(#diagGradH)" stroke-width="2.5" stroke-dasharray="6 4" opacity=".7"></line>
+          <line x1="250" y1="250" x2="332" y2="363" stroke="url(#diagGradH)" stroke-width="2.5" stroke-dasharray="6 4" opacity=".7"></line>
+          <line x1="250" y1="250" x2="168" y2="363" stroke="url(#diagGradH)" stroke-width="2.5" stroke-dasharray="6 4" opacity=".7"></line>
+          <line x1="250" y1="250" x2="117" y2="207" stroke="url(#diagGradH)" stroke-width="2.5" stroke-dasharray="6 4" opacity=".7"></line>
+
+          <!-- 中央円 -->
+          <circle cx="250" cy="250" r="72" fill="url(#diagGrad)" filter="url(#glow)" opacity=".95"></circle>
+          <text x="250" y="238" text-anchor="middle" font-family="&#39;Shippori Mincho&#39;,serif" font-size="14" font-weight="800" fill="white" letter-spacing="2">企業運営</text>
+          <text x="250" y="257" text-anchor="middle" font-family="&#39;Shippori Mincho&#39;,serif" font-size="14" font-weight="800" fill="white" letter-spacing="2">の最適化</text>
+
+          <!-- ノード①：上（戦略設計） -->
+          <circle cx="250" cy="110" r="54" fill="white" stroke="url(#diagGrad)" stroke-width="2.5" filter="url(#nodeShadow)"></circle>
+          <text x="250" y="102" text-anchor="middle" font-family="&#39;Shippori Mincho&#39;,serif" font-size="14" font-weight="700" fill="#e85d8a">戦略</text>
+          <text x="250" y="120" text-anchor="middle" font-family="&#39;Shippori Mincho&#39;,serif" font-size="14" font-weight="700" fill="#e85d8a">設計</text>
+
+          <!-- ノード②：右上（コンセプト企画） -->
+          <circle cx="383" cy="207" r="54" fill="white" stroke="url(#diagGrad)" stroke-width="2.5" filter="url(#nodeShadow)"></circle>
+          <text x="383" y="196" text-anchor="middle" font-family="&#39;Shippori Mincho&#39;,serif" font-size="12" font-weight="700" fill="#e85d8a">コンセプト</text>
+          <text x="383" y="213" text-anchor="middle" font-family="&#39;Shippori Mincho&#39;,serif" font-size="14" font-weight="700" fill="#e85d8a">企画</text>
+
+          <!-- ノード③：右下（導線設計） -->
+          <circle cx="332" cy="363" r="54" fill="white" stroke="url(#diagGrad)" stroke-width="2.5" filter="url(#nodeShadow)"></circle>
+          <text x="332" y="355" text-anchor="middle" font-family="&#39;Shippori Mincho&#39;,serif" font-size="14" font-weight="700" fill="#e85d8a">導線</text>
+          <text x="332" y="373" text-anchor="middle" font-family="&#39;Shippori Mincho&#39;,serif" font-size="14" font-weight="700" fill="#e85d8a">設計</text>
+
+          <!-- ノード④：左下（面談成約） -->
+          <circle cx="168" cy="363" r="54" fill="white" stroke="url(#diagGrad)" stroke-width="2.5" filter="url(#nodeShadow)"></circle>
+          <text x="168" y="355" text-anchor="middle" font-family="&#39;Shippori Mincho&#39;,serif" font-size="14" font-weight="700" fill="#e85d8a">面談</text>
+          <text x="168" y="373" text-anchor="middle" font-family="&#39;Shippori Mincho&#39;,serif" font-size="14" font-weight="700" fill="#e85d8a">成約</text>
+
+          <!-- ノード⑤：左上（運用改善） -->
+          <circle cx="117" cy="207" r="54" fill="white" stroke="url(#diagGrad)" stroke-width="2.5" filter="url(#nodeShadow)"></circle>
+          <text x="117" y="199" text-anchor="middle" font-family="&#39;Shippori Mincho&#39;,serif" font-size="14" font-weight="700" fill="#e85d8a">運用</text>
+          <text x="117" y="217" text-anchor="middle" font-family="&#39;Shippori Mincho&#39;,serif" font-size="14" font-weight="700" fill="#e85d8a">改善</text>
+        </svg>
+        <p class="diagram-caption">5つの柱で<strong>集客を仕組み化</strong>します</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════
+  WORRIES
+══════════════════════════ -->
+<section id="worries" class="sec sec-cream">
+  <div class="inner-wide">
+    <div class="sec-label">
+      <span class="en">Worries</span>
+      <span class="ja">こんなお悩み、ありませんか？</span>
+    </div>
+    <div class="pain-row">
+      <div class="pain-list">
+        <div class="pain-item visible" data-delay="0"><span class="pain-num">01</span><span class="pain-text">頑張って投稿してるのに問い合わせが来ない</span></div>
+        <div class="pain-item visible" data-delay="80"><span class="pain-num">02</span><span class="pain-text">何を投稿すれば集客に繋がるのかわからない</span></div>
+        <div class="pain-item visible" data-delay="160"><span class="pain-num">03</span><span class="pain-text">フォロワーは増えても体験・入会に繋がらない</span></div>
+        <div class="pain-item visible" data-delay="240"><span class="pain-num">04</span><span class="pain-text">塾運営が忙しくてSNSまで手が回らない</span></div>
+        <div class="pain-item visible" data-delay="320"><span class="pain-num">05</span><span class="pain-text">インスタを始めたけど正解がわからず止まっている</span></div>
+      </div>
+      <div class="insight-card visible" data-delay="0">
+        <blockquote>原因は「投稿の質や量」ではなく、「設計の不在」です。</blockquote>
+        <p>塾・スクールの多くが同じ壁にぶつかっています。「誰に」「何を伝え」「どう問い合わせに繋げるか」という設計がないことが、集客できない本当の理由です。</p>
+        <div class="insight-badge"><span class="dot"></span><span>集客塾は、その設計から一緒に作ります。</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════
+  WHY（できない理由・交互）
+══════════════════════════ -->
+<section id="why" class="sec sec-ivory">
+  <div class="inner-wide">
+    <div class="sec-label">
+      <span class="en">Why</span>
+      <span class="ja">なぜインスタで集客できないのか？</span>
+    </div>
+    <div class="why-lead">
+      <p class="lead">多くの場合、問題は「投稿」ではありません。集客できない本当の理由は、設計の欠如にあります。</p>
+    </div>
+
+    <!-- デスクトップ：交互レイアウト -->
+    <div class="alt-block" style="margin-top:2rem" data-delay="0">
+      <div class="alt-visual"><div class="big-num">01</div><div class="big-icon">🎯</div></div>
+      <div class="alt-text">
+        <span class="tag">Problem 01</span>
+        <h3 class="h3">ターゲットが不明確</h3>
+        <p class="lead">誰に向けたアカウントか決まっていないため、誰にも刺さらない投稿になっています。投稿内容がバラバラで、見た人が「自分ごと」として受け取れない状態です。</p>
+      </div>
+    </div>
+    <div class="alt-block rev" data-delay="0">
+      <div class="alt-visual"><div class="big-num">02</div><div class="big-icon">🗺️</div></div>
+      <div class="alt-text">
+        <span class="tag">Problem 02</span>
+        <h3 class="h3">導線が設計されていない</h3>
+        <p class="lead">問い合わせや体験申込みまでの流れが作られておらず、見てもらっても行動に繋がりません。プロフィールから体験申込みまでの「道」がない状態です。</p>
+      </div>
+    </div>
+    <div class="alt-block" data-delay="0">
+      <div class="alt-visual"><div class="big-num">03</div><div class="big-icon">🎲</div></div>
+      <div class="alt-text">
+        <span class="tag">Problem 03</span>
+        <h3 class="h3">感覚で投稿している</h3>
+        <p class="lead">戦略なく思いついたことを投稿しているため、一貫性がなくフォロワーが増えません。「何のために投稿するか」が曖昧なまま運用が続いています。</p>
+      </div>
+    </div>
+    <div class="alt-block rev" data-delay="0">
+      <div class="alt-visual"><div class="big-num">04</div><div class="big-icon">📊</div></div>
+      <div class="alt-text">
+        <span class="tag">Problem 04</span>
+        <h3 class="h3">改善の視点がない</h3>
+        <p class="lead">数値や反応を見て改善する仕組みがなく、同じ失敗を繰り返しています。何が効いているか・効いていないかを測る基準がない状態です。</p>
+      </div>
+    </div>
+
+    <!-- モバイル：シンプルカード -->
+    <div class="why-mobile-cards">
+      <div class="why-m-card visible" data-delay="0"><span class="why-m-num">01</span><div class="why-m-body"><span class="tag">Problem 01</span><h3>ターゲットが不明確</h3><p>誰に向けたアカウントか決まっていないため、誰にも刺さらない投稿になっています。</p></div></div>
+      <div class="why-m-card visible" data-delay="80"><span class="why-m-num">02</span><div class="why-m-body"><span class="tag">Problem 02</span><h3>導線が設計されていない</h3><p>問い合わせや体験申込みまでの流れが作られておらず、見ても行動に繋がりません。</p></div></div>
+      <div class="why-m-card visible" data-delay="160"><span class="why-m-num">03</span><div class="why-m-body"><span class="tag">Problem 03</span><h3>感覚で投稿している</h3><p>戦略なく思いついたことを投稿しているため、一貫性がなくフォロワーが増えません。</p></div></div>
+      <div class="why-m-card visible" data-delay="240"><span class="why-m-num">04</span><div class="why-m-body"><span class="tag">Problem 04</span><h3>改善の視点がない</h3><p>数値や反応を見て改善する仕組みがなく、同じ失敗を繰り返しています。</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════
+  SERVICES
+══════════════════════════ -->
+<section id="services" class="sec sec-cream">
+  <div class="inner-wide">
+    <div class="sec-label">
+      <span class="en">Services</span>
+      <span class="ja">サービス内容</span>
+    </div>
+    <div class="inner" style="max-width:var(--col);margin-bottom:1rem">
+      <p class="lead">運用代行にとどまらず、集客できるインスタを一緒に設計・改善するフルサポートです。</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc-card visible" data-delay="0"><div class="svc-icon">🎯</div><h3>アカウント設計</h3><p>ターゲット設定・コンセプト設計・方向性決定を行います。</p></div>
+      <div class="svc-card visible" data-delay="65"><div class="svc-icon">✏️</div><h3>投稿企画</h3><p>集客につながる投稿テーマ・構成を戦略的に設計します。</p></div>
+      <div class="svc-card visible" data-delay="130"><div class="svc-icon">🖼️</div><h3>投稿制作</h3><p>投稿内容作成・構成作り・改善提案を行います。</p></div>
+      <div class="svc-card visible" data-delay="195"><div class="svc-icon">💬</div><h3>運用サポート</h3><p>投稿添削・改善アドバイス・運用相談に対応します。</p></div>
+      <div class="svc-card visible" data-delay="260"><div class="svc-icon">🔗</div><h3>導線設計</h3><p>プロフ・ストーリー・DM導線を最適化します。</p></div>
+      <div class="svc-card visible" data-delay="325"><div class="svc-icon">🤝</div><h3>面談サポート</h3><p>月1〜2回のオンライン面談で伴走します。</p></div>
+      <div class="svc-card visible" data-delay="390"><div class="svc-icon">📈</div><h3>改善・分析</h3><p>反応・数値を元に継続的な改善提案を行います。</p></div>
+      <div class="svc-card visible" data-delay="455"><div class="svc-icon">🏆</div><h3>集客戦略</h3><p>体験・問い合わせまでの流れを丸ごと設計します。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════
+  PLANS
+══════════════════════════ -->
+<section id="plans" class="sec sec-dark">
+  <div class="inner-wide">
+    <div class="sec-label sec-label-dark">
+      <span class="en">Plans</span>
+      <span class="ja">選べる３つのプラン</span>
+    </div>
+    <div class="inner" style="max-width:var(--col);margin-bottom:1rem">
+      <p class="lead lead-white">状況やご予算に合わせて最適なプランをお選びいただけます。まずはお試しプランから始めることも可能です。</p>
+    </div>
+    <div class="plans-grid">
+      <div class="plan-card visible" data-delay="0">
+        <div class="plan-head"><div class="plan-name">お試しプラン</div><div class="plan-desc">まずは試してみたい方に</div></div>
+        <div class="plan-body"><ul class="plan-features"><li>月２回投稿</li><li>月１回 30分オンライン面談</li><li>簡易運用アドバイス</li><li>改善フィードバック</li></ul></div>
+      </div>
+      <div class="plan-card featured visible" data-delay="110">
+        <div class="plan-head"><div class="plan-name">スタンダードプラン</div><div class="plan-desc">本格的に集客したい方に</div></div>
+        <div class="plan-body"><ul class="plan-features"><li>月４回投稿</li><li>月２回 60分オンライン面談</li><li>投稿企画・構成サポート</li><li>運用改善・集客導線設計</li></ul></div>
+      </div>
+      <div class="plan-card visible" data-delay="220">
+        <div class="plan-head"><div class="plan-name">プレミアムプラン</div><div class="plan-desc">完全にお任せしたい方に</div></div>
+        <div class="plan-body"><ul class="plan-features"><li>月８回投稿</li><li>月２回 60分オンライン面談</li><li>優先対応</li><li>運用・集客フル相談</li><li>体験・入会導線まで設計</li></ul></div>
+      </div>
+    </div>
+    <p class="plans-note">※ 料金は「集客導線」「改善」「伴走」込みの投資です。無理な営業は一切いたしません。</p>
+  </div>
+</section>
+
+<!-- ══════════════════════════
+  DIFFERENCE
+══════════════════════════ -->
+<section id="difference" class="sec sec-ivory">
+  <div class="inner-wide">
+    <div class="sec-label">
+      <span class="en">Difference</span>
+      <span class="ja">他の運用代行との違い</span>
+    </div>
+    <div class="diff-wrap">
+      <div class="diff-table">
+        <div class="diff-row hdr visible" data-delay="0"><div class="diff-cell hd lbl">比較項目</div><div class="diff-cell hd">一般的な運用代行</div><div class="diff-cell hd us-hd">集客塾</div></div>
+        <div class="diff-row visible" data-delay="45"><div class="diff-cell lbl">対象</div><div class="diff-cell">業種問わず</div><div class="diff-cell us"><span class="chk">✓</span> 塾・スクール専門</div></div>
+        <div class="diff-row visible" data-delay="90"><div class="diff-cell lbl">目的</div><div class="diff-cell">投稿・フォロー</div><div class="diff-cell us"><span class="chk">✓</span> 問い合わせ・体験</div></div>
+        <div class="diff-row visible" data-delay="135"><div class="diff-cell lbl">投稿</div><div class="diff-cell">作るだけ</div><div class="diff-cell us"><span class="chk">✓</span> 集客導線込み</div></div>
+        <div class="diff-row visible" data-delay="180"><div class="diff-cell lbl">戦略</div><div class="diff-cell">ほぼなし</div><div class="diff-cell us"><span class="chk">✓</span> 最初に設計から</div></div>
+        <div class="diff-row visible" data-delay="225"><div class="diff-cell lbl">改善</div><div class="diff-cell">ほぼなし</div><div class="diff-cell us"><span class="chk">✓</span> 数字をみて改善</div></div>
+        <div class="diff-row visible" data-delay="270"><div class="diff-cell lbl">サポート</div><div class="diff-cell">チャットのみ</div><div class="diff-cell us"><span class="chk">✓</span> 面談付き</div></div>
+        <div class="diff-row visible" data-delay="315"><div class="diff-cell lbl">立場</div><div class="diff-cell">外注</div><div class="diff-cell us"><span class="chk">✓</span> 集客パートナー</div></div>
+        <div class="diff-row visible" data-delay="360"><div class="diff-cell lbl">現場理解</div><div class="diff-cell">ほぼなし</div><div class="diff-cell us"><span class="chk">✓</span> 教育現場経験あり</div></div>
+      </div>
+    </div>
+    <p class="diff-scroll-hint">← スクロールで全体を確認 →</p>
+  </div>
+</section>
+
+<!-- ══════════════════════════
+  FLOW
+══════════════════════════ -->
+<section id="flow" class="sec sec-cream">
+  <div class="inner-wide">
+    <div class="sec-label">
+      <span class="en">Flow</span>
+      <span class="ja">ご利用の流れ</span>
+    </div>
+    <div class="inner" style="max-width:var(--col);margin-bottom:1rem">
+      <p class="lead">無料相談から始まり、集客の仕組みができあがるまでをしっかり伴走します。</p>
+    </div>
+    <div class="flow-list">
+      <div class="flow-step visible" data-delay="0"><div class="flow-left"><div class="flow-num">1</div><div class="flow-line"></div></div><div class="flow-content"><h3>無料相談</h3><p>現状・悩み・目標をヒアリングし、方向性を整理します。</p></div></div>
+      <div class="flow-step visible" data-delay="85"><div class="flow-left"><div class="flow-num">2</div><div class="flow-line"></div></div><div class="flow-content"><h3>現状ヒアリング</h3><p>アカウントと投稿を見て、集客できない原因を明確にします。</p></div></div>
+      <div class="flow-step visible" data-delay="170"><div class="flow-left"><div class="flow-num">3</div><div class="flow-line"></div></div><div class="flow-content"><h3>プラン決定</h3><p>目的に合ったプランと運用方針を決めます。</p></div></div>
+      <div class="flow-step visible" data-delay="255"><div class="flow-left"><div class="flow-num">4</div><div class="flow-line"></div></div><div class="flow-content"><h3>アカウント・集客設計</h3><p>ターゲット・投稿内容・問い合わせ導線を設計します。</p></div></div>
+      <div class="flow-step visible" data-delay="340"><div class="flow-left"><div class="flow-num">5</div><div class="flow-line"></div></div><div class="flow-content"><h3>投稿・運用スタート</h3><p>投稿・運用をスタートし、反応を見ながら進めます。</p></div></div>
+      <div class="flow-step visible" data-delay="425"><div class="flow-left"><div class="flow-num">6</div><div class="flow-line"></div></div><div class="flow-content"><h3>月次面談・改善</h3><p>定期面談で数値と反応を確認し改善します。</p></div></div>
+      <div class="flow-step visible" data-delay="510"><div class="flow-left"><div class="flow-num">7</div><div class="flow-line"></div></div><div class="flow-content"><h3>集客の仕組化</h3><p>問い合わせが生まれる運用の型を作ります。</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════
+  INSTAGRAM
+══════════════════════════ -->
+<section id="insta-feed" class="sec sec-ivory">
+  <div class="inner-wide">
+    <div class="sec-label">
+      <span class="en">Instagram</span>
+      <span class="ja">集客塾の最新投稿</span>
+    </div>
+    <div class="inner" style="max-width:var(--col);margin-bottom:.5rem">
+      <p class="lead">実際の投稿をご覧ください。集客に繋がるコンテンツを日々発信しています。</p>
+      <a href="https://www.instagram.com/shukyaku_juku_official" target="_blank" class="insta-handle-link"><span>📷</span>@shukyaku_juku_official</a>
+    </div>
+    <div class="insta-grid" id="instaGrid"><div class="insta-embed-wrap"><div class="insta-placeholder"><span class="ph-icon">📸</span><span>投稿URLを追加すると<br>ここに表示されます</span></div></div><div class="insta-embed-wrap"><div class="insta-placeholder"><span class="ph-icon">📸</span><span>投稿URLを追加すると<br>ここに表示されます</span></div></div><div class="insta-embed-wrap"><div class="insta-placeholder"><span class="ph-icon">📸</span><span>投稿URLを追加すると<br>ここに表示されます</span></div></div></div>
+    <div class="insta-url-box">
+      <p><strong>投稿を追加する：</strong>Instagramの投稿を開き「…」→「リンクをコピー」でURLを取得して貼り付けてください。<br><span style="font-size:.71rem;opacity:.6">例：https://www.instagram.com/p/ABC123/</span></p>
+      <div class="insta-row">
+        <input type="url" class="insta-input" id="instaUrlInput" placeholder="投稿URLを貼り付け...">
+        <button class="insta-add" onclick="addEmbed()">追加する</button>
+      </div>
+      <p class="insta-msg" id="instaMsg"></p>
+    </div>
+    <div class="insta-footer">
+      <a href="https://www.instagram.com/shukyaku_juku_official" target="_blank" class="insta-profile-btn"><span>📷</span>Instagramをフォローする</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════
+  FUTURE
+══════════════════════════ -->
+<section id="future" class="sec sec-dark">
+  <div class="inner-wide">
+    <div class="sec-label sec-label-dark">
+      <span class="en">Future</span>
+      <span class="ja">集客塾と作る将来像</span>
+    </div>
+    <div class="inner" style="max-width:var(--col);margin-bottom:1rem">
+      <p class="lead lead-white">集客の仕組みができると、塾経営が変わります。</p>
+    </div>
+    <div class="future-grid">
+      <div class="future-card visible" data-delay="0"><div class="future-icon">⚙️</div><h3>生徒募集が仕組み化される</h3><p>毎回手探りで募集する必要がなくなり、安定した集客の流れが生まれます。</p></div>
+      <div class="future-card visible" data-delay="95"><div class="future-icon">🏆</div><h3>地域で選ばれる塾になる</h3><p>インスタを通じて信頼と実績が伝わり、地域の保護者から選ばれるブランドになります。</p></div>
+      <div class="future-card" data-delay="190"><div class="future-icon">💡</div><h3>価格競争から抜け出せる</h3><p>価値が正しく伝わることで、価格ではなく内容で選ばれるようになります。</p></div>
+      <div class="future-card" data-delay="285"><div class="future-icon">📅</div><h3>長期的に安定経営できる</h3><p>集客が安定することで、本来の授業・指導に集中できる余裕が生まれます。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════
+  CTA
+══════════════════════════ -->
+<section id="cta" class="sec sec-ivory" style="text-align:center">
+  <div class="inner-wide">
+    <div class="sec-label" style="justify-content:center;align-items:center">
+      <span class="en">Contact</span>
+      <span class="ja">まずは無料でご相談ください</span>
+    </div>
+    <div class="inner" style="max-width:var(--col);margin-bottom:1rem">
+      <p class="lead">インスタを始めるか迷っている、今の運用を見てほしい、集客の方向性を整理したい——だけでもOKです。</p>
+    </div>
+    <div class="cta-cards">
+      <div class="cta-card">
+        <div class="cta-card-icon">💚</div>
+        <h3>LINEで相談する</h3>
+        <p>友だち追加後にメッセージをお送りください。一番かんたんな方法です。</p>
+        <div class="line-btn-wrap"><a href="https://lin.ee/Wwx6qy4"><img src="./集客塾 _ 塾・スクール専門 Instagram集客パートナー_files/ja.png" alt="友だち追加" height="36" border="0"></a></div>
+      </div>
+      <div class="cta-card">
+        <div class="cta-card-icon">📸</div>
+        <h3>Instagram DMで相談する</h3>
+        <p>DMに「<strong style="color:var(--grad-1)">集客</strong>」と送るだけで無料相談の日程を調整します。</p>
+        <a href="https://www.instagram.com/shukyaku_juku_official" target="_blank" class="insta-btn"><span>📩</span>@shukyaku_juku_official</a>
+      </div>
+    </div>
+    <p class="cta-note">※ 無理な営業は一切いたしません。お気軽にどうぞ。</p>
+  </div>
+</section>
+
+<!-- ══════════════════════════
+  INSTAGRAM 診断
+══════════════════════════ -->
+<section id="diagnosis" class="sec sec-cream">
+  <div class="inner-wide">
+    <div class="sec-label">
+      <span class="en">Diagnosis</span>
+      <span class="ja">自社インスタの課題を確認してみる</span>
+    </div>
+    <div class="inner" style="max-width:660px;margin:0 auto">
+      <p class="lead" style="margin-bottom:2rem">InstagramアカウントのURLを入力するだけで、公開情報をもとに簡易診断レポートを表示します。相談前の自己確認にもご活用ください。</p>
+
+      <!-- 入力エリア -->
+      <div class="diag-input-wrap">
+        <div class="diag-input-row">
+          <div class="diag-input-icon">📸</div>
+          <input type="url" id="diagUrl" class="diag-input" placeholder="https://www.instagram.com/アカウント名/" autocomplete="off" autocapitalize="off">
+          <button class="diag-btn" onclick="runDiagnosis()">診断する</button>
+        </div>
+        <p class="diag-hint">例: https://www.instagram.com/shukyaku_juku_official/</p>
+      </div>
+
+      <!-- ローディング -->
+      <div class="diag-loading" id="diagLoading">
+        <div class="diag-spinner"></div>
+        <span>分析中...</span>
+      </div>
+
+      <!-- エラー -->
+      <div class="diag-error" id="diagError"></div>
+
+      <!-- 結果パネル -->
+      <div class="diag-result" id="diagResult">
+        <!-- ヘッダー -->
+        <div class="diag-profile" id="diagProfile"></div>
+        <!-- メトリクスグリッド -->
+        <div class="diag-metrics" id="diagMetrics"></div>
+        <!-- スコアバー -->
+        <div class="diag-scores" id="diagScores"></div>
+        <!-- アドバイス -->
+        <div class="diag-advice" id="diagAdvice"></div>
+        <!-- CTA -->
+        <div class="diag-cta">
+          <p class="diag-cta-text">より詳しい診断は無料相談で。プロの目線でアカウントを分析します。</p>
+          <a href="https://kousuke-91.github.io/shukyakujuku/#cta" class="btn btn-primary">無料相談を申し込む →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <a href="https://kousuke-91.github.io/shukyakujuku/#hero" class="footer-logo-link">
+    <span class="footer-logo">集客塾</span>
+    <span class="footer-logo-sub">Shukyaku Juku</span>
+  </a>
+  <div>
+    <a href="https://www.instagram.com/shukyaku_juku_official" target="_blank">@shukyaku_juku_official</a>
+  </div>
+  <div>© 2025 集客塾 All rights reserved.</div>
+</footer>
+
+<script data-cfasync="false" src="./集客塾 _ 塾・スクール専門 Instagram集客パートナー_files/email-decode.min.js.ダウンロード"></script><script>
+/* ── NAV ACTIVE ── */
+const sections = document.querySelectorAll('section[id]');
+const navLinks = document.querySelectorAll('.nav-links a[href^="#"]');
+function updateNav(){
+  const h = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--nav-h'));
+  let cur='';
+  sections.forEach(s=>{ if(window.scrollY >= s.offsetTop - h - 10) cur=s.id; });
+  navLinks.forEach(a=> a.classList.toggle('active', a.getAttribute('href')==='#'+cur));
+}
+const navbar = document.getElementById('navbar');
+const fab = document.getElementById('scrollTop');
+window.addEventListener('scroll',()=>{
+  const y=window.scrollY||window.pageYOffset;
+  navbar.classList.toggle('scrolled',y>50);
+  fab.classList.toggle('show',y>400);
+  updateNav();
+},{passive:true});
+/* 画面回転時にレイアウト再計算 */
+window.addEventListener('orientationchange',()=>{
+  setTimeout(updateNav, 300);
+});
+window.addEventListener('resize',()=>{
+  updateNav();
+},{passive:true});
+
+/* ── DRAWER ── */
+const drawer=document.getElementById('mobileDrawer');
+const hamburger=document.getElementById('hamburger');
+let open=false;
+let _scrollY=0;
+function toggleDrawer(){
+  open=!open;
+  drawer.classList.toggle('open',open);
+  hamburger.classList.toggle('open',open);
+  if(open){
+    _scrollY=window.scrollY||window.pageYOffset;
+    document.body.style.overflow='hidden';
+    document.body.style.position='fixed';
+    document.body.style.top=-_scrollY+'px';
+    document.body.style.width='100%';
+  } else {
+    document.body.style.overflow='';
+    document.body.style.position='';
+    document.body.style.top='';
+    document.body.style.width='';
+    window.scrollTo(0,_scrollY);
+  }
+}
+
+/* ── REVEAL ── */
+const obs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      const d=parseInt(e.target.dataset.delay||0);
+      setTimeout(()=>e.target.classList.add('visible'),d);
+    }
+  });
+},{threshold:0.1});
+[
+  {sel:'.pain-item',    step:80},
+  {sel:'.insight-card', step:0},
+  {sel:'.alt-block',    step:0},
+  {sel:'.why-m-card',   step:80},
+  {sel:'.svc-card',     step:65},
+  {sel:'.plan-card',    step:110},
+  {sel:'.diff-row',     step:45},
+  {sel:'.flow-step',    step:85},
+  {sel:'.future-card',  step:95},
+].forEach(({sel,step})=>{
+  document.querySelectorAll(sel).forEach((el,i)=>{
+    el.dataset.delay=i*step;
+    obs.observe(el);
+  });
+});
+
+/* ── INSTAGRAM EMBEDS ── */
+const IG_KEY='ig_embed_urls';
+let urls=[];
+try{urls=JSON.parse(localStorage.getItem(IG_KEY)||'[]');}catch(e){}
+
+function isValidIg(u){return /instagram\.com\/(p|reel|tv)\/[\w-]+/i.test(u)}
+function cleanIg(u){
+  try{
+    const p=new URL(u).pathname.split('/').filter(Boolean);
+    const i=p.findIndex(x=>['p','reel','tv'].includes(x));
+    return i===-1||!p[i+1]?null:`https://www.instagram.com/${p[i]}/${p[i+1]}/`;
+  }catch(e){return null}
+}
+function renderGrid(){
+  const g=document.getElementById('instaGrid');
+  g.innerHTML='';
+  if(!urls.length){
+    for(let i=0;i<3;i++){
+      const w=document.createElement('div');
+      w.className='insta-embed-wrap';
+      w.innerHTML='<div class="insta-placeholder"><span class="ph-icon">📸</span><span>投稿URLを追加すると<br>ここに表示されます</span></div>';
+      g.appendChild(w);
+    }
+    return;
+  }
+  urls.forEach((url,i)=>{
+    const w=document.createElement('div');
+    w.className='insta-embed-wrap';
+    w.innerHTML=`<button class="insta-del-btn" onclick="delEmbed(${i})" title="削除">✕</button><blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="${url}" data-instgrm-version="14" style="background:#FFF;border:0;border-radius:3px;box-shadow:0 0 1px 0 rgba(0,0,0,.5),0 1px 10px 0 rgba(0,0,0,.15);margin:0;max-width:100%;min-width:100%;padding:0;width:99.375%"></blockquote>`;
+    g.appendChild(w);
+  });
+  if(window.instgrm) window.instgrm.Embeds.process();
+}
+function addEmbed(){
+  const inp=document.getElementById('instaUrlInput');
+  const msg=document.getElementById('instaMsg');
+  const raw=inp.value.trim();
+  if(!raw){msg.textContent='URLを入力してください。';return}
+  if(!isValidIg(raw)){msg.textContent='有効なInstagramの投稿URLを入力してください。';return}
+  const clean=cleanIg(raw);
+  if(!clean){msg.textContent='URLを正しく解析できませんでした。';return}
+  if(urls.includes(clean)){msg.textContent='この投稿はすでに追加されています。';return}
+  urls.push(clean);
+  try{localStorage.setItem(IG_KEY,JSON.stringify(urls));}catch(e){}
+  inp.value='';msg.textContent='✓ 追加しました！';
+  setTimeout(()=>{msg.textContent=''},3000);
+  renderGrid();
+}
+function delEmbed(i){
+  urls.splice(i,1);
+  try{localStorage.setItem(IG_KEY,JSON.stringify(urls));}catch(e){}
+  renderGrid();
+}
+document.getElementById('instaUrlInput').addEventListener('keydown',e=>{if(e.key==='Enter')addEmbed()});
+(function(){
+  const sc=document.createElement('script');
+  sc.src='https://www.instagram.com/embed.js';
+  sc.async=true;sc.defer=true;
+  sc.onload=()=>{if(window.instgrm)window.instgrm.Embeds.process()};
+  document.body.appendChild(sc);
+})();
+/* ── INSTAGRAM 診断 ── */
+async function runDiagnosis(){
+  const raw = document.getElementById('diagUrl').value.trim();
+  const errEl   = document.getElementById('diagError');
+  const loadEl  = document.getElementById('diagLoading');
+  const resultEl= document.getElementById('diagResult');
+
+  // reset
+  errEl.className='diag-error'; errEl.textContent='';
+  resultEl.className='diag-result';
+  loadEl.className='diag-loading';
+
+  // URLからユーザー名を抽出
+  let username = '';
+  try{
+    const url = new URL(raw.includes('instagram.com') ? raw : 'https://www.instagram.com/'+raw.replace('@',''));
+    const parts = url.pathname.split('/').filter(Boolean);
+    username = parts[0] || '';
+  }catch(e){ username = raw.replace('@','').replace(/\//g,'').trim(); }
+
+  if(!username){ showDiagError('InstagramのアカウントURLまたはユーザー名を入力してください。'); return; }
+
+  loadEl.className='diag-loading active';
+
+  try{
+    // Instagram公開APIでプロフィール情報取得
+    // oEmbedは公開アカウントのプロフィール情報は取れないため
+    // allorigins proxy経由でInstagramページをフェッチして解析
+    const proxyUrl = `https://api.allorigins.win/get?url=${encodeURIComponent('https://www.instagram.com/'+username+'/?__a=1&__d=dis')}`;
+    let data = null;
+    let fetchOk = false;
+
+    try{
+      const res = await fetch(proxyUrl, {signal: AbortSignal.timeout ? AbortSignal.timeout(8000) : undefined});
+      if(res.ok){
+        const json = await res.json();
+        const body = json.contents || '';
+        // JSONパースを試みる
+        if(body && body.trim().startsWith('{')){
+          data = JSON.parse(body);
+          fetchOk = true;
+        }
+      }
+    }catch(fe){ /* fallthrough to demo mode */ }
+
+    loadEl.className='diag-loading';
+
+    if(fetchOk && data && data.graphql){
+      // 実データ取得成功
+      const user = data.graphql.user;
+      renderDiagnosis({
+        username: user.username,
+        fullName: user.full_name,
+        followers: user.edge_followed_by.count,
+        following: user.edge_follow.count,
+        posts: user.edge_owner_to_timeline_media.count,
+        isPrivate: user.is_private,
+        isBusiness: user.is_business_account,
+        bio: user.biography,
+      });
+    } else {
+      // プロキシ取得不可 → 公開情報ベースの参考診断をデモ表示
+      renderDiagnosisDemo(username);
+    }
+
+  }catch(e){
+    loadEl.className='diag-loading';
+    renderDiagnosisDemo(username);
+  }
+}
+
+function showDiagError(msg){
+  document.getElementById('diagLoading').className='diag-loading';
+  const el = document.getElementById('diagError');
+  el.textContent = msg;
+  el.className = 'diag-error active';
+}
+
+function fmtNum(n){
+  if(n>=10000) return (n/10000).toFixed(1)+'万';
+  if(n>=1000)  return (n/1000).toFixed(1)+'千';
+  return String(n);
+}
+
+function calcScores(d){
+  // フォロワー規模スコア
+  let followerScore = Math.min(100, Math.round(Math.log10(Math.max(d.followers,1)+1)/5*100));
+  followerScore = Math.max(10, followerScore);
+
+  // 投稿量スコア（塾向けは月3〜5投稿が理想。100投稿=満点）
+  let postScore = Math.min(100, Math.round(d.posts/100*100));
+  postScore = Math.max(5, postScore);
+
+  // フォロワー/フォロー比（良いアカウントは比率高い）
+  let ratioScore = 50;
+  if(d.following > 0){
+    const ratio = d.followers / d.following;
+    ratioScore = Math.min(100, Math.round(ratio * 25));
+    ratioScore = Math.max(5, ratioScore);
+  }
+
+  // ビジネスアカウント設定
+  let bizScore = d.isBusiness ? 80 : 30;
+
+  return {followerScore, postScore, ratioScore, bizScore};
+}
+
+function genAdvice(d, scores){
+  const tips = [];
+  if(!d.isBusiness) tips.push('プロアカウント（ビジネス）に切り替えると、インサイト（数値）が見えるようになり改善がしやすくなります。');
+  if(d.followers < 500) tips.push('フォロワーが少ない段階では「誰に届けるか」を明確にした設計が最優先です。ターゲット設定から見直しましょう。');
+  if(d.posts < 30) tips.push('投稿数がまだ少ない状態です。継続的な発信がアルゴリズムにも評価されます。月3〜5本を目安に続けましょう。');
+  if(scores.ratioScore < 40) tips.push('フォロー数に対してフォロワー数が少ない状態です。相互フォロー頼りの運用から、コンテンツ起点の集客に切り替えましょう。');
+  if(d.isPrivate) tips.push('アカウントが非公開設定になっています。集客目的では公開設定に変更することが必要です。');
+  if(tips.length===0) tips.push('基本的な設定は整っています。次は投稿の質・導線設計・プロフィール最適化に取り組むと集客力がさらに上がります。');
+  return tips;
+}
+
+function renderDiagnosis(d){
+  const scores = calcScores(d);
+  const advice = genAdvice(d, scores);
+  buildResult(d.username, d.isPrivate, d.isBusiness, d.followers, d.following, d.posts, scores, advice, false);
+}
+
+function renderDiagnosisDemo(username){
+  // APIが取れない場合のデモ表示（公開情報のみの参考値）
+  const d = {
+    username: username,
+    isPrivate: false,
+    isBusiness: null, // 不明
+    followers: null,
+    following: null,
+    posts: null,
+  };
+  const advice = [
+    'プロアカウント（ビジネス）に切り替えると、インサイト数値が確認でき改善がしやすくなります。',
+    'ターゲット設定・プロフィール最適化・問い合わせ導線の3点が集客の基盤です。',
+    'フォロワー数より「問い合わせ数」につながる設計が塾集客では重要です。',
+  ];
+  buildResult(username, false, null, null, null, null, null, advice, true);
+}
+
+function buildResult(username, isPrivate, isBusiness, followers, following, posts, scores, advice, isDemo){
+  // プロフィール
+  document.getElementById('diagProfile').innerHTML = `
+    <div class="diag-avatar">📸</div>
+    <div class="diag-profile-info">
+      <div class="diag-handle">@${username}</div>
+      <div class="diag-account-type">${isDemo ? '参考診断モード（公開APIで取得できなかったため推定表示）' : (isBusiness ? '✅ ビジネスアカウント' : '⚠️ 個人アカウント')}</div>
+    </div>`;
+
+  // メトリクス
+  document.getElementById('diagMetrics').innerHTML = `
+    <div class="diag-metric-card">
+      <span class="diag-metric-val">${followers!=null ? fmtNum(followers) : '—'}</span>
+      <span class="diag-metric-label">フォロワー数</span>
+    </div>
+    <div class="diag-metric-card">
+      <span class="diag-metric-val">${posts!=null ? fmtNum(posts) : '—'}</span>
+      <span class="diag-metric-label">投稿数</span>
+    </div>
+    <div class="diag-metric-card">
+      <span class="diag-metric-val">${following!=null ? fmtNum(following) : '—'}</span>
+      <span class="diag-metric-label">フォロー数</span>
+    </div>`;
+
+  // スコアバー（デモ時は表示しない）
+  if(scores && !isDemo){
+    document.getElementById('diagScores').innerHTML = `
+      <div class="diag-scores-title">📊 アカウント分析スコア</div>
+      ${mkScore('フォロワー規模', scores.followerScore)}
+      ${mkScore('投稿継続度', scores.postScore)}
+      ${mkScore('エンゲージメント比率', scores.ratioScore)}
+      ${mkScore('アカウント設定', scores.bizScore)}`;
+    // アニメーション
+    setTimeout(()=>{
+      document.querySelectorAll('.diag-score-fill').forEach(el=>{
+        el.style.width = el.dataset.w;
+      });
+    }, 80);
+  } else {
+    document.getElementById('diagScores').innerHTML = '';
+  }
+
+  // アドバイス
+  document.getElementById('diagAdvice').innerHTML = `
+    <div class="diag-advice-title">💡 改善のヒント</div>
+    <ul class="diag-advice-list">${advice.map(t=>`<li>${t}</li>`).join('')}</ul>`;
+
+  document.getElementById('diagResult').className = 'diag-result active';
+
+  // 結果へスクロール
+  setTimeout(()=>{
+    document.getElementById('diagResult').scrollIntoView({behavior:'smooth', block:'start'});
+  }, 150);
+}
+
+function mkScore(label, pct){
+  return `<div class="diag-score-item">
+    <div class="diag-score-head">
+      <span class="diag-score-name">${label}</span>
+      <span class="diag-score-pct">${pct}%</span>
+    </div>
+    <div class="diag-score-track"><div class="diag-score-fill" data-w="${pct}%"></div></div>
+  </div>`;
+}
+
+// Enterキー対応
+document.getElementById('diagUrl').addEventListener('keydown',e=>{if(e.key==='Enter')runDiagnosis()});
+
+renderGrid();
+</script><script src="./集客塾 _ 塾・スクール専門 Instagram集客パートナー_files/embed.js.ダウンロード" async="" defer=""></script>
+
+</body></html>
